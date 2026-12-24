@@ -1,0 +1,40 @@
+[
+  {
+    "id": "ambit_week_start",
+    "key": "ambit_week_start",
+    "value": "monday",
+    "description": "First day of the ambit reporting week",
+    "updatedAt": 1699000000000,
+    "updatedBy": "fb_u_001"
+  },
+  {
+    "id": "export_max_rows",
+    "key": "export_max_rows",
+    "value": 5000,
+    "type": "number",
+    "description": "CSV export soft cap",
+    "updatedAt": null,
+    "updatedBy": "fb_u_002"
+  },
+  {
+    "id": "feature_ical",
+    "key": "feature_ical",
+    "value": false,
+    "type": "boolean",
+    "description": null,
+    "updatedBy": "fb_missing_user"
+  },
+  {
+    "id": "report_template",
+    "key": "report_template",
+    "value": { "sections": ["ambits", "reception"], "locale": "pt" },
+    "updatedBy": "fb_u_001"
+  },
+  {
+    "id": "broken_type",
+    "key": "broken_type",
+    "value": "42",
+    "type": "integer-ish",
+    "updatedBy": null
+  }
+]

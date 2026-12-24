@@ -1,0 +1,1099 @@
+{
+  "common": {
+    "app_name": "Alpha Observatory"
+  },
+  "nav": {
+    "primary_label": "Main navigation",
+    "menu_open": "Open menu",
+    "user_menu": "Account menu",
+    "sign_out": "Sign out",
+    "locale_switcher": "Change language",
+    "theme": {
+      "label": "Color theme",
+      "light": "Light",
+      "dark": "Dark",
+      "system_resolved": "System ({scheme})"
+    },
+    "dashboard": "Dashboard",
+    "users": "Users",
+    "approvals": "Approvals",
+    "activities": "Activities",
+    "reception": "Reception",
+    "administration": "Administration",
+    "logs": "Audit logs",
+    "profile": "Profile"
+  },
+  "auth": {
+    "sign_in_title": "Sign in",
+    "sign_in_description": "Use your organization Google account to access Alpha Observatory.",
+    "continue_google": "Continue with Google",
+    "switch_account_hint": "Signed in with a different account? Sign out first.",
+    "provisioned_note": "Accounts are provisioned in an inactive state and activated by an administrator."
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "description": "Welcome to Alpha Observatory.",
+    "welcome": "Hello, {name}",
+    "account_summary": "Your current account state (resolved live from the database).",
+    "write_access": "Write access",
+    "overview": {
+      "section_label": "Admin overview",
+      "heading": "Admin overview",
+      "generated_at": "Updated at {time} · refreshes every 30 s",
+      "stats": {
+        "users_total": "Registered users",
+        "users_detail": "{active} active · {inactive} inactive · {suspended} suspended",
+        "pending": "Pending registrations",
+        "pending_oldest": "Oldest waiting since {date}",
+        "pending_none": "Nothing waiting for review",
+        "activities_total": "Activities (all time)",
+        "activities_month": "{month}: {count} activities · {participants} participations",
+        "reception_total": "Reception entries (all time)",
+        "reception_month": "{month}: {count} entries",
+        "new_users_month": "New users this month",
+        "new_users_month_detail": "Registered during {month} (UTC)",
+        "audit_total": "Audit log entries",
+        "audit_24h": "{count} in the last 24 hours"
+      },
+      "online": {
+        "title": "Online now",
+        "window_hint": "Active in the last {minutes} minutes",
+        "empty": "No one else has been active recently."
+      },
+      "health": {
+        "title": "Application health",
+        "description": "Live status of this server instance.",
+        "status_ok": "Healthy",
+        "status_down": "Unavailable",
+        "database": "Database",
+        "db_latency": "Connected · {ms} ms",
+        "uptime": "Uptime",
+        "uptime_value": "{days}d {hours}h {minutes}m",
+        "app_version": "App version",
+        "node_version": "Node.js",
+        "environment": "Environment",
+        "memory": "Memory (RSS)",
+        "memory_value": "{mb} MB"
+      },
+      "recent": {
+        "title": "Recent activities",
+        "description": "The 5 most recent activities by date.",
+        "empty": "No activities recorded yet."
+      }
+    }
+  },
+  "registration": {
+    "meta_title": "Join Alpha Observatory",
+    "title": "Registration",
+    "description": "Apply to join Alpha Observatory. Your submission will be reviewed by an administrator.",
+    "fields": {
+      "full_name": "Full name",
+      "email": "Email",
+      "contact_type": "I want to join as",
+      "gender": "Gender",
+      "group_age": "Age group",
+      "occupation": "Occupation",
+      "local_hour": "Local time / availability",
+      "media_contacted": "How did you hear about us?",
+      "placeholder_optional": "Optional",
+      "placeholder_local_hour": "e.g. evenings (UTC+0)",
+      "placeholder_media": "e.g. email, facebook",
+      "media_hint": "Separate multiple items with commas.",
+      "contacted_by": "Contacted by"
+    },
+    "contacted_by": {
+      "hint": "Optional — pick the person who contacted you, if any.",
+      "search_placeholder": "Search by name…",
+      "open_list": "Open the list of contacts",
+      "clear": "Clear the selected contact",
+      "loading": "Loading…",
+      "no_results": "No matching names.",
+      "error": "Could not load the list. Try again."
+    },
+    "options": {
+      "contact_type": {
+        "volunteer": "Volunteer",
+        "beneficiary": "Beneficiary",
+        "partner": "Partner",
+        "other": "Other"
+      },
+      "gender": {
+        "male": "Male",
+        "female": "Female",
+        "other": "Other",
+        "prefer_not_to_say": "Prefer not to say"
+      },
+      "group_age": {
+        "18-25": "18-25",
+        "26-35": "26-35",
+        "36-50": "36-50",
+        "50+": "50+"
+      }
+    },
+    "form": {
+      "submit": "Submit registration",
+      "submitting": "Submitting…",
+      "turnstile_dev_note": "Security check disabled in development (Turnstile keys not configured).",
+      "success": {
+        "title": "Registration submitted",
+        "description": "Thanks! Your registration was received and is awaiting review."
+      },
+      "errors": {
+        "generic": "Registration failed",
+        "VALIDATION_ERROR": "Please correct the highlighted fields",
+        "ALREADY_EXISTS": "This email already has a registration",
+        "RATE_LIMIT_EXCEEDED": "Too many attempts",
+        "BOT_DETECTED": "Security check failed",
+        "INTERNAL_ERROR": "An unexpected error occurred"
+      }
+    },
+    "success": {
+      "meta_title": "Registration received",
+      "title": "Thank you!",
+      "description": "Your registration has been received and will be reviewed by an administrator. You will be notified when your account is activated.",
+      "back_home": "Back to home"
+    }
+  },
+  "users": {
+    "meta_title": "Users",
+    "title": "Users",
+    "description": "Collaborator directory. Soft-deleted records are hidden by default.",
+    "back_to_list": "Back to users",
+    "back_to_record": "Back to record",
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive",
+      "suspended": "Suspended"
+    },
+    "filters": {
+      "search_placeholder": "Search by name or email…",
+      "status": "Status",
+      "role": "Role",
+      "country": "Country"
+    },
+    "columns": {
+      "full_name": "Full name",
+      "email": "Email",
+      "role": "Role",
+      "status": "Status",
+      "country": "Country",
+      "followed_by": "Followed by",
+      "created_at": "Created"
+    },
+    "actions": {
+      "create": "New user",
+      "edit": "Edit",
+      "delete": "Delete",
+      "export": "Export CSV"
+    },
+    "delete": {
+      "success": {
+        "title": "User deleted"
+      },
+      "errors": {
+        "generic": "Could not delete the user",
+        "VALIDATION_ERROR": "Invalid request",
+        "FORBIDDEN": "You do not have permission to delete users",
+        "NOT_FOUND": "User not found",
+        "INVALID_STATE": "This user cannot be deleted",
+        "RATE_LIMIT_EXCEEDED": "Too many requests",
+        "INTERNAL_ERROR": "An unexpected error occurred"
+      }
+    },
+    "new": {
+      "meta_title": "New user",
+      "title": "Create user"
+    },
+    "edit": {
+      "meta_title": "Edit user",
+      "title": "Edit user"
+    },
+    "avatar": {
+      "title": "User photo",
+      "file_label": "User photo file",
+      "description": "Upload a small square image (PNG, JPEG, GIF or WebP) for this user.",
+      "choose": "Choose image",
+      "upload": "Upload",
+      "remove": "Remove",
+      "hint": "Maximum size: {max} MB.",
+      "pending": "Selected: {name}",
+      "preview_alt": "User photo preview",
+      "entity_name": "this user's photo",
+      "success_upload": "Photo updated",
+      "success_remove": "Photo removed",
+      "error_too_large": "The image exceeds the maximum size of {max} MB.",
+      "error_type": "Unsupported image type. Use PNG, JPEG, GIF or WebP."
+    },
+    "detail": {
+      "meta_title": "User details",
+      "card_title": "Collaborator card",
+      "not_set": "Not set",
+      "followed_by": "Followed by",
+      "country": "Country",
+      "local_hour": "Local time / availability",
+      "media_contacted": "Media contacted",
+      "first_activity_date": "First activity date",
+      "contacted_by": "Contacted by",
+      "gender": "Gender",
+      "group_age": "Age group",
+      "contact_type": "Contact type",
+      "occupation": "Occupation",
+      "created_at": "Created",
+      "updated_at": "Updated",
+      "social": "Social networks"
+    },
+    "form": {
+      "fields": {
+        "full_name": "Full name",
+        "email": "Email",
+        "role_id": "Role",
+        "status": "Status",
+        "country_id": "Country",
+        "followed_by_id": "Followed by",
+        "contacted_by_id": "Contacted by",
+        "local_hour": "Local time / availability",
+        "media_contacted": "Media contacted",
+        "first_activity_date": "First activity date",
+        "gender": "Gender",
+        "group_age": "Age group",
+        "occupation": "Occupation",
+        "contact_type": "Contact type"
+      },
+      "options": {
+        "status": {
+          "active": "Active",
+          "inactive": "Inactive",
+          "suspended": "Suspended"
+        },
+        "contact_type": {
+          "volunteer": "Volunteer",
+          "beneficiary": "Beneficiary",
+          "partner": "Partner",
+          "other": "Other"
+        },
+        "gender": {
+          "male": "Male",
+          "female": "Female",
+          "other": "Other",
+          "prefer_not_to_say": "Prefer not to say"
+        },
+        "group_age": {
+          "18-25": "18-25",
+          "26-35": "26-35",
+          "36-50": "36-50",
+          "50+": "50+"
+        }
+      },
+      "none": "None",
+      "placeholder": "Select…",
+      "placeholder_media": "e.g. email, facebook",
+      "media_hint": "Separate multiple items with commas.",
+      "submit_create": "Create user",
+      "submit_edit": "Save changes",
+      "submitting": "Saving…",
+      "cancel": "Cancel",
+      "success": {
+        "create": "User created",
+        "edit": "User updated"
+      },
+      "errors": {
+        "generic": "Could not save the user",
+        "VALIDATION_ERROR": "Please correct the highlighted fields",
+        "ALREADY_EXISTS": "This email is already in use",
+        "FORBIDDEN": "You do not have permission to manage users",
+        "NOT_FOUND": "User not found",
+        "INVALID_STATE": "This change is not allowed",
+        "RATE_LIMIT_EXCEEDED": "Too many requests. Please slow down.",
+        "INTERNAL_ERROR": "An unexpected error occurred"
+      }
+    }
+  },
+  "approvals": {
+    "meta_title": "Approvals",
+    "title": "Pending registrations",
+    "description": "Public submissions awaiting review. Only pending records are listed.",
+    "back_to_list": "Back to approvals",
+    "email_conflict": "Email already in users",
+    "cancel": "Cancel",
+    "submitting": "Saving…",
+    "status": {
+      "pending": "Pending",
+      "approved": "Approved",
+      "rejected": "Rejected"
+    },
+    "filters": {
+      "search_placeholder": "Search by name or email…"
+    },
+    "columns": {
+      "full_name": "Full name",
+      "email": "Email",
+      "contact_type": "Contact type",
+      "proposed_role": "Proposed role",
+      "submitted_at": "Submitted"
+    },
+    "actions": {
+      "approve": "Approve",
+      "reject": "Reject",
+      "review": "Review"
+    },
+    "approve": {
+      "title": "Approve {name}?",
+      "description": "A new active user will be created from this submission and the registration will be marked approved. Both changes happen in one transaction.",
+      "notes_label": "Review notes (optional)",
+      "confirm": "Approve",
+      "success": "Registration approved"
+    },
+    "reject": {
+      "title": "Reject {name}?",
+      "description": "The registration will be marked rejected. A reason is required and will be recorded in the audit trail.",
+      "notes_label": "Rejection reason (required)",
+      "confirm": "Reject",
+      "success": "Registration rejected"
+    },
+    "detail": {
+      "meta_title": "Registration details",
+      "card_title": "Submission",
+      "not_set": "Not set",
+      "contact_type": "Contact type",
+      "gender": "Gender",
+      "group_age": "Age group",
+      "occupation": "Occupation",
+      "local_hour": "Local time / availability",
+      "media_contacted": "Media contacted",
+      "first_activity_date": "First activity date",
+      "country": "Country",
+      "followed_by": "Followed by",
+      "contacted_by": "Contacted by",
+      "reviewed_at": "Reviewed",
+      "reviewed_by": "Reviewed by",
+      "review_notes": "Review notes",
+      "promoted_to_user": "Promoted user",
+      "role_fallback": "Read (default)",
+      "social": "Social networks"
+    },
+    "options": {
+      "contact_type": {
+        "volunteer": "Volunteer",
+        "beneficiary": "Beneficiary",
+        "partner": "Partner",
+        "other": "Other"
+      },
+      "gender": {
+        "male": "Male",
+        "female": "Female",
+        "other": "Other",
+        "prefer_not_to_say": "Prefer not to say"
+      },
+      "group_age": {
+        "18-25": "18-25",
+        "26-35": "26-35",
+        "36-50": "36-50",
+        "50+": "50+"
+      }
+    },
+    "errors": {
+      "generic": "Could not process the registration",
+      "VALIDATION_ERROR": "Please correct the highlighted fields",
+      "ALREADY_EXISTS": "A user with this email already exists",
+      "FORBIDDEN": "You do not have permission to review registrations",
+      "NOT_FOUND": "Registration not found",
+      "INVALID_STATE": "This registration has already been reviewed",
+      "RATE_LIMIT_EXCEEDED": "Too many requests. Please slow down.",
+      "INTERNAL_ERROR": "An unexpected error occurred"
+    }
+  },
+  "activities": {
+    "meta_title": "Activities",
+    "title": "Activities",
+    "description": "Records of activities and events with their participants.",
+    "back_to_list": "Back to activities",
+    "cancel": "Cancel",
+    "submitting": "Saving…",
+    "columns": {
+      "title": "Title",
+      "type": "Type",
+      "date": "Date",
+      "participants": "Participants",
+      "created_at": "Created"
+    },
+    "filters": {
+      "search_placeholder": "Search by title…",
+      "type": "Activity type",
+      "date_from": "From",
+      "date_to": "To"
+    },
+    "actions": {
+      "create": "New activity",
+      "edit": "Edit",
+      "delete": "Delete"
+    },
+    "form": {
+      "fields": {
+        "activity_type_id": "Activity type",
+        "activity_date": "Activity date",
+        "title": "Title",
+        "notes": "Notes"
+      },
+      "placeholder": "Select…",
+      "submit_create": "Create activity",
+      "submit_edit": "Save changes",
+      "submitting": "Saving…",
+      "cancel": "Cancel",
+      "success": {
+        "create": "Activity created",
+        "edit": "Activity updated"
+      },
+      "errors": {
+        "generic": "Could not save the activity",
+        "VALIDATION_ERROR": "Please correct the highlighted fields",
+        "ALREADY_EXISTS": "This record already exists",
+        "FORBIDDEN": "You do not have permission to manage activities",
+        "NOT_FOUND": "Activity not found",
+        "INVALID_STATE": "The selected activity type is inactive",
+        "RATE_LIMIT_EXCEEDED": "Too many requests. Please slow down.",
+        "INTERNAL_ERROR": "An unexpected error occurred"
+      }
+    },
+    "new": {
+      "meta_title": "New activity",
+      "title": "New activity"
+    },
+    "edit": {
+      "meta_title": "Edit activity",
+      "title": "Edit activity"
+    },
+    "detail": {
+      "meta_title": "Activity details",
+      "card_title": "Activity",
+      "type": "Type",
+      "activity_date": "Activity date",
+      "participants_count": "Participants",
+      "created_at": "Created",
+      "updated_at": "Updated",
+      "notes": "Notes",
+      "back": "Back to activity"
+    },
+    "delete": {
+      "success": {
+        "title": "Activity deleted"
+      },
+      "errors": {
+        "generic": "Could not delete the activity",
+        "FORBIDDEN": "You do not have permission to delete activities",
+        "NOT_FOUND": "Activity not found",
+        "INVALID_STATE": "This activity has already been deleted",
+        "RATE_LIMIT_EXCEEDED": "Too many requests. Please slow down.",
+        "INTERNAL_ERROR": "An unexpected error occurred"
+      }
+    },
+    "participants": {
+      "title": "Participants",
+      "columns": {
+        "user": "Participant",
+        "email": "Email",
+        "attended_at": "Attended",
+        "notes": "Notes"
+      },
+      "add": {
+        "user_label": "Add collaborator",
+        "notes_label": "Notes (optional)",
+        "submit": "Add participant",
+        "submitting": "Adding…",
+        "success": "Participant added",
+        "errors": {
+          "generic": "Could not add the participant",
+          "VALIDATION_ERROR": "Please correct the highlighted fields",
+          "ALREADY_EXISTS": "This user is already a participant",
+          "FORBIDDEN": "You do not have permission to manage participants",
+          "NOT_FOUND": "Activity not found",
+          "INVALID_STATE": "This activity has been deleted",
+          "RATE_LIMIT_EXCEEDED": "Too many requests. Please slow down.",
+          "INTERNAL_ERROR": "An unexpected error occurred"
+        }
+      },
+      "remove": {
+        "label": "Remove participant",
+        "success": "Participant removed",
+        "errors": {
+          "generic": "Could not remove the participant",
+          "FORBIDDEN": "You do not have permission to manage participants",
+          "NOT_FOUND": "Participant not found in this activity",
+          "RATE_LIMIT_EXCEEDED": "Too many requests. Please slow down.",
+          "INTERNAL_ERROR": "An unexpected error occurred"
+        }
+      }
+    },
+    "types": {
+      "meta_title": "Activity types",
+      "title": "Activity types",
+      "description": "Catalog of activity types. Only administrators can change it.",
+      "active": "Active",
+      "inactive": "Inactive",
+      "dialog": {
+        "description": "Names must be unique. Deletion is refused while activities still reference this type."
+      },
+      "fields": {
+        "name": "Name",
+        "description": "Description",
+        "is_active": "Active (available for new activities)"
+      },
+      "columns": {
+        "name": "Name",
+        "description": "Description",
+        "status": "Status",
+        "usage": "Activities",
+        "created_at": "Created"
+      },
+      "actions": {
+        "create": "New type",
+        "edit": "Edit",
+        "activate": "Activate",
+        "deactivate": "Deactivate",
+        "delete": "Delete"
+      },
+      "create": {
+        "title": "New activity type",
+        "confirm": "Create",
+        "success": "Activity type created"
+      },
+      "edit": {
+        "title": "Edit activity type",
+        "confirm": "Save",
+        "success": "Activity type updated"
+      },
+      "activate": {
+        "success": "Activity type activated"
+      },
+      "deactivate": {
+        "success": "Activity type deactivated"
+      },
+      "delete": {
+        "success": "Activity type deleted",
+        "errors": {
+          "generic": "Could not delete the activity type",
+          "FORBIDDEN": "Only administrators can manage activity types",
+          "NOT_FOUND": "Activity type not found",
+          "INVALID_STATE": "This activity type is used by existing activities",
+          "RATE_LIMIT_EXCEEDED": "Too many requests. Please slow down.",
+          "INTERNAL_ERROR": "An unexpected error occurred"
+        }
+      },
+      "errors": {
+        "generic": "Could not save the activity type",
+        "VALIDATION_ERROR": "Please correct the highlighted fields",
+        "ALREADY_EXISTS": "An activity type with this name already exists",
+        "FORBIDDEN": "Only administrators can manage activity types",
+        "NOT_FOUND": "Activity type not found",
+        "INVALID_STATE": "This activity type is used by existing activities",
+        "RATE_LIMIT_EXCEEDED": "Too many requests. Please slow down.",
+        "INTERNAL_ERROR": "An unexpected error occurred"
+      }
+    }
+  },
+  "reception": {
+    "meta_title": "Reception log",
+    "title": "Reception log",
+    "description": "Who came in, when and why. Entries are immutable once recorded.",
+    "back_to_list": "Back to reception log",
+    "kind": {
+      "registered": "Registered",
+      "visitor": "Visitor"
+    },
+    "columns": {
+      "entry_date": "Entry time",
+      "who": "Who",
+      "purpose": "Purpose",
+      "kind": "Type",
+      "created_by": "Recorded by"
+    },
+    "filters": {
+      "search_placeholder": "Search visitor, purpose, notes…",
+      "date_from": "From",
+      "date_to": "To"
+    },
+    "actions": {
+      "create": "Quick entry",
+      "back_to_log": "Back to log"
+    },
+    "new": {
+      "meta_title": "Quick reception entry",
+      "title": "Quick reception entry",
+      "description": "Log a collaborator visit or a walk-in visitor. Pick a registered user or type the visitor name — at least one is required."
+    },
+    "detail": {
+      "meta_title": "Reception entry",
+      "title": "Reception entry",
+      "title_fallback": "Reception entry",
+      "entry_date": "Entry time",
+      "visitor_name": "Visitor",
+      "purpose": "Purpose",
+      "notes": "Notes",
+      "created_at": "Recorded at",
+      "created_by": "Recorded by",
+      "user": "Collaborator"
+    },
+    "form": {
+      "fields": {
+        "entry_date": "Entry time",
+        "user_id": "Registered user",
+        "visitor_name": "Visitor name",
+        "visitor_name_placeholder": "Walk-in visitor…",
+        "purpose": "Purpose",
+        "notes": "Notes"
+      },
+      "placeholder": "Select a user…",
+      "identity_hint": "Either a registered user or a visitor name is required.",
+      "submit": "Record entry",
+      "back_to_log": "Back to log",
+      "success": {
+        "create": "Reception entry recorded"
+      },
+      "errors": {
+        "generic": "Could not record the entry",
+        "VALIDATION_ERROR": "Please correct the highlighted fields",
+        "FORBIDDEN": "You do not have permission to record reception entries",
+        "NOT_FOUND": "Reception entry not found",
+        "INVALID_STATE": "The entry cannot be recorded in the current state",
+        "RATE_LIMIT_EXCEEDED": "Too many requests. Please slow down.",
+        "INTERNAL_ERROR": "An unexpected error occurred"
+      }
+    }
+  },
+  "administration": {
+    "meta_title": "Administration",
+    "title": "Administration",
+    "description": "Application settings and role permissions.",
+    "back_to_administration": "Back to administration",
+    "cancel": "Cancel",
+    "submitting": "Saving…",
+    "sections": {
+      "settings": {
+        "title": "Application settings",
+        "description": "External access tokens and the country list.",
+        "open": "Manage settings"
+      },
+      "roles": {
+        "title": "Roles & permissions",
+        "description": "View the role matrix. Only administrators can edit permissions.",
+        "open": "View roles"
+      },
+      "countries": {
+        "title": "Countries",
+        "description": "Reference list used by user profiles.",
+        "open": "Open settings"
+      }
+    },
+    "settings": {
+      "meta_title": "Settings",
+      "title": "Settings",
+      "description": "External access tokens and the country list.",
+      "generic_title": "External access",
+      "hint": "Keys are lowercased automatically. Changes are audit-logged.",
+      "dialog": {
+        "description": "Values are validated against the selected type."
+      },
+      "columns": {
+        "id": "Key",
+        "type": "Type",
+        "value": "Value",
+        "description": "Description",
+        "updated_at": "Last update"
+      },
+      "actions": {
+        "create": "New setting",
+        "edit": "Edit setting",
+        "delete": "Delete setting"
+      },
+      "create": {
+        "title": "New setting"
+      },
+      "edit": {
+        "title": "Edit setting"
+      },
+      "form": {
+        "fields": {
+          "id": "Key",
+          "type": "Type",
+          "value": "Value",
+          "description": "Description"
+        },
+        "types": {
+          "string": "Text",
+          "number": "Number",
+          "boolean": "Yes / No",
+          "json": "JSON"
+        },
+        "value_placeholder": "Choose a value",
+        "id_hint": "Existing keys are overwritten by the saved value.",
+        "submit": {
+          "create": "Create",
+          "edit": "Save"
+        },
+        "success": {
+          "create": "Setting created",
+          "edit": "Setting saved"
+        },
+        "errors": {
+          "VALIDATION_ERROR": "Invalid data",
+          "UNAUTHORIZED": "Your session expired. Sign in again.",
+          "FORBIDDEN": "Only administrators can manage settings.",
+          "NOT_FOUND": "Setting not found",
+          "RATE_LIMIT_EXCEEDED": "Too many requests. Please slow down.",
+          "INTERNAL_ERROR": "Unexpected error. Try again.",
+          "generic": "Could not save the setting"
+        }
+      },
+      "delete": {
+        "success": "Setting deleted",
+        "errors": {
+          "NOT_FOUND": "Setting not found",
+          "FORBIDDEN": "Only administrators can delete settings.",
+          "generic": "Could not delete the setting"
+        }
+      }
+    },
+    "countries": {
+      "title": "Countries",
+      "description": "Create, edit, activate or remove reference countries.",
+      "hint": "Removing a country unassigns it from the users that reference it.",
+      "active": "Active",
+      "inactive": "Inactive",
+      "dialog": {
+        "description": "ISO 3166-1 alpha-2 code, uppercased automatically."
+      },
+      "columns": {
+        "name": "Name",
+        "code": "Code",
+        "timezone": "Timezone",
+        "status": "Status",
+        "usage": "Users"
+      },
+      "actions": {
+        "create": "New country",
+        "edit": "Edit country",
+        "activate": "Activate country",
+        "deactivate": "Deactivate country",
+        "delete": "Delete country"
+      },
+      "create": {
+        "title": "New country",
+        "confirm": "Create",
+        "success": "Country created"
+      },
+      "edit": {
+        "title": "Edit country",
+        "confirm": "Save",
+        "success": "Country saved"
+      },
+      "activate": {
+        "success": "Country activated"
+      },
+      "deactivate": {
+        "success": "Country deactivated"
+      },
+      "fields": {
+        "name": "Name",
+        "code": "Code",
+        "timezone": "Timezone",
+        "timezone_hint": "IANA name, e.g. Europe/Lisbon",
+        "is_active": "Active"
+      },
+      "errors": {
+        "VALIDATION_ERROR": "Invalid data",
+        "ALREADY_EXISTS": "A country with this code already exists.",
+        "UNAUTHORIZED": "Your session expired. Sign in again.",
+        "FORBIDDEN": "Only administrators can manage countries.",
+        "NOT_FOUND": "Country not found",
+        "RATE_LIMIT_EXCEEDED": "Too many requests. Please slow down.",
+        "INTERNAL_ERROR": "Unexpected error. Try again.",
+        "generic": "Could not save the country"
+      },
+      "delete": {
+        "success": "Country deleted",
+        "errors": {
+          "NOT_FOUND": "Country not found",
+          "FORBIDDEN": "Only administrators can delete countries.",
+          "generic": "Could not delete the country"
+        }
+      },
+      "search_label": "Search countries",
+      "search_placeholder": "Search by name, code or timezone…"
+    },
+    "roles": {
+      "meta_title": "Roles & permissions",
+      "title": "Roles & permissions",
+      "description": "Which permissions each role grants.",
+      "hint_edit": "Toggle permissions and save. Changes take effect on the next action and are audit-logged.",
+      "hint_readonly": "Read-only view. Only administrators can change permissions.",
+      "loading": "Loading roles…",
+      "system_badge": "System",
+      "discard": "Discard",
+      "save": {
+        "label": "Save changes",
+        "success": "Permissions updated"
+      },
+      "errors": {
+        "VALIDATION_ERROR": "Invalid data",
+        "UNAUTHORIZED": "Your session expired. Sign in again.",
+        "FORBIDDEN": "Only administrators can edit permissions.",
+        "NOT_FOUND": "Role or permission not found.",
+        "INVALID_STATE": "Operation refused.",
+        "RATE_LIMIT_EXCEEDED": "Too many requests. Please slow down.",
+        "INTERNAL_ERROR": "Unexpected error. Try again.",
+        "generic": "Could not save permissions"
+      }
+    },
+    "tokens": {
+      "title": "External access",
+      "description": "Access tokens for external read-only queries (AI/automation). Tokens expire after at most 7 days; expired tokens are removed automatically 3 days later.",
+      "hint": "The token value is shown only once, at creation. Store it securely — it cannot be recovered.",
+      "active": "Active",
+      "expired": "Expired",
+      "cancel": "Cancel",
+      "generating": "Generating…",
+      "copy_failed": "Could not copy — select the token text manually.",
+      "columns": {
+        "name": "Name",
+        "token": "Token",
+        "description": "Description",
+        "expires_at": "Expires",
+        "last_used_at": "Last used",
+        "created_at": "Created"
+      },
+      "fields": {
+        "name": "Name",
+        "name_placeholder": "e.g. Owner AI assistant",
+        "description": "Description",
+        "description_placeholder": "What will use this token…",
+        "ttl_days": "Validity (days)",
+        "ttl_hint": "Between 1 and {max} days."
+      },
+      "actions": {
+        "generate": "Generate token",
+        "delete": "Delete token"
+      },
+      "generate": {
+        "title": "Generate access token",
+        "description": "Name the token, describe its purpose and choose a validity of up to 7 days. The value is generated by the server.",
+        "submit": "Generate token",
+        "created_hint": "Token created. Copy it now — this is the only time it will be shown.",
+        "token_label": "Access token",
+        "copy": "Copy token",
+        "show_once_warning": "This value will never be shown again. If you lose it, delete the token and generate a new one.",
+        "done": "Done",
+        "copy_prompt": "Copy AI prompt with token",
+        "prompt_copied": "AI prompt copied",
+        "copy_prompt_hint": "Copies the full ready-to-paste prompt for your AI assistant, with this token already embedded as the last line.",
+        "prompt_copy_failed": "Could not copy the prompt — use the README template instead."
+      },
+      "delete": {
+        "success": "Token deleted",
+        "errors": {
+          "generic": "Could not delete the token",
+          "NOT_FOUND": "Token not found",
+          "FORBIDDEN": "Only administrators can manage access tokens.",
+          "UNAUTHORIZED": "Your session expired. Sign in again.",
+          "RATE_LIMIT_EXCEEDED": "Too many requests. Please slow down.",
+          "INTERNAL_ERROR": "Unexpected error. Try again."
+        }
+      },
+      "errors": {
+        "generic": "Could not generate the token",
+        "VALIDATION_ERROR": "Please correct the highlighted fields",
+        "FORBIDDEN": "Only administrators can manage access tokens.",
+        "UNAUTHORIZED": "Your session expired. Sign in again.",
+        "RATE_LIMIT_EXCEEDED": "Too many requests. Please slow down.",
+        "INTERNAL_ERROR": "Unexpected error. Try again."
+      },
+      "api_hint": "Read-only endpoint: GET /api/external/{users|activities|countries} with header Authorization: Bearer <token>."
+    },
+    "social_networks": {
+      "title": "Social networks",
+      "description": "Add new social networks or deactivate old ones. Networks are never deleted or renamed — existing user entries keep their meaning.",
+      "hint": "Deactivating hides a network from new selections; handles already stored are kept.",
+      "active": "Active",
+      "inactive": "Inactive",
+      "dialog_description": "The name is permanent once created — it cannot be renamed or deleted.",
+      "columns": {
+        "name": "Name",
+        "status": "Status",
+        "usage": "Users"
+      },
+      "actions": {
+        "create": "New network",
+        "activate": "Activate network",
+        "deactivate": "Deactivate network"
+      },
+      "create": {
+        "title": "New social network",
+        "confirm": "Create",
+        "success": "Social network created"
+      },
+      "activate": {
+        "success": "Social network activated"
+      },
+      "deactivate": {
+        "success": "Social network deactivated"
+      },
+      "fields": {
+        "name": "Name",
+        "is_active": "Active"
+      },
+      "errors": {
+        "VALIDATION_ERROR": "Invalid data",
+        "ALREADY_EXISTS": "A network with this name already exists.",
+        "UNAUTHORIZED": "Your session expired. Sign in again.",
+        "FORBIDDEN": "Only administrators can manage social networks.",
+        "NOT_FOUND": "Social network not found",
+        "RATE_LIMIT_EXCEEDED": "Too many requests. Please slow down.",
+        "INTERNAL_ERROR": "Unexpected error. Try again.",
+        "generic": "Could not save the social network"
+      }
+    }
+  },
+  "logs": {
+    "meta_title": "Audit logs",
+    "title": "Audit logs",
+    "description": "Immutable trail of privileged operations. Sensitive fields in payloads are masked.",
+    "columns": {
+      "occurred_at": "When",
+      "action": "Action",
+      "user": "User",
+      "entity": "Entity",
+      "ip": "IP"
+    },
+    "actions": {
+      "view_payload": "View payload",
+      "create": "Create",
+      "update": "Update",
+      "delete": "Delete",
+      "approve": "Approve",
+      "reject": "Reject",
+      "login": "Login",
+      "logout": "Logout",
+      "export": "Export",
+      "import": "Import"
+    },
+    "filters": {
+      "action": "Action",
+      "user": "User",
+      "entity_type": "Entity",
+      "date_from": "From",
+      "date_to": "To"
+    },
+    "dialog": {
+      "title": "Audit entry",
+      "description": "Full request context of this audit entry.",
+      "fields": {
+        "occurred_at": "Occurred at",
+        "action": "Action",
+        "user": "User",
+        "entity": "Entity",
+        "ip": "IP address",
+        "user_agent": "User agent"
+      },
+      "payload": {
+        "previous": "Previous data",
+        "new": "New data"
+      },
+      "masking_note": "Sensitive values (e.g. emails) are masked server-side before display.",
+      "close": "Close"
+    }
+  },
+  "profile": {
+    "meta_title": "My profile",
+    "title": "My profile",
+    "description": "View and edit your own data. Role, status and email are managed by administrators.",
+    "readonly": {
+      "title": "Account",
+      "email": "Email",
+      "role": "Role",
+      "status": "Status",
+      "followed_by": "Followed by",
+      "contacted_by": "Contacted by",
+      "created_at": "Member since",
+      "updated_at": "Last update",
+      "note": "These fields are read-only: your email is your Google sign-in address, and role/status changes go through administration."
+    },
+    "avatar": {
+      "title": "Profile photo",
+      "file_label": "Profile photo file",
+      "description": "Upload a small square image (PNG, JPEG, GIF or WebP).",
+      "choose": "Choose image",
+      "upload": "Upload",
+      "remove": "Remove",
+      "hint": "Maximum size: {max} MB.",
+      "pending": "Selected: {name}",
+      "preview_alt": "Profile photo preview",
+      "entity_name": "your profile photo",
+      "success_upload": "Photo updated",
+      "success_remove": "Photo removed",
+      "error_too_large": "The image exceeds the maximum size of {max} MB.",
+      "error_type": "Unsupported image type. Use PNG, JPEG, GIF or WebP."
+    },
+    "form": {
+      "title": "Personal data",
+      "submitting": "Saving...",
+      "success": "Profile updated"
+    },
+    "errors": {
+      "generic": "Could not save your profile",
+      "VALIDATION_ERROR": "Please correct the highlighted fields",
+      "FORBIDDEN": "You do not have permission to manage your profile",
+      "NOT_FOUND": "Your account was not found",
+      "RATE_LIMIT_EXCEEDED": "Too many requests. Please slow down.",
+      "INTERNAL_ERROR": "An unexpected error occurred"
+    },
+    "sessions": {
+      "title": "Sessions",
+      "description": "End every active session of your account on all devices. You will need to sign in again, including on this device.",
+      "button": "Sign out everywhere",
+      "confirm_title": "Sign out everywhere?",
+      "confirm_description": "All sessions of your account will be terminated, including this one. Use this if you suspect someone else has access to your account.",
+      "confirm_action": "Sign out everywhere",
+      "success": "All sessions revoked",
+      "error": "Could not revoke sessions. Try again."
+    }
+  },
+  "suspended": {
+    "title": "Account suspended",
+    "description": "Your account has been suspended by an administrator. Contact support if you believe this is a mistake."
+  },
+  "pending_approval": {
+    "title": "Awaiting activation",
+    "description": "Your account has been created and is waiting for activation by an administrator."
+  },
+  "table": {
+    "empty": "No data",
+    "loading": "Loading…",
+    "previous": "Previous",
+    "next": "Next",
+    "page_indicator": "Page {page}",
+    "last_page": "Last page",
+    "search_placeholder": "Search…",
+    "all": "All",
+    "apply_filters": "Apply filters",
+    "clear_filters": "Clear",
+    "confirm_title": "Confirm deletion",
+    "confirm_delete_description": "Are you sure you want to delete {entityName}?",
+    "confirm_delete": "Delete",
+    "cancel": "Cancel"
+  },
+  "errors": {
+    "unexpected_title": "Something went wrong",
+    "unexpected_description": "An unexpected error occurred. Try again; if it persists, contact an administrator.",
+    "unexpected_description_ref": "An unexpected error occurred (ref: {digest}). If it persists, contact an administrator.",
+    "boundary_title": "Something went wrong",
+    "boundary_description": "An unexpected error occurred. Try again; if it persists, contact an administrator.",
+    "boundary_description_ref": "An unexpected error occurred. Try again; if it persists, contact an administrator. (ref: {digest})",
+    "try_again": "Try again"
+  },
+  "toast": {},
+  "social": {
+    "label": "Social networks",
+    "select_placeholder": "Select networks…",
+    "hint": "Pick one or more networks and fill in your username or phone number. A selection left empty is not saved.",
+    "handle_placeholder": "Contact",
+    "remove": "Remove {network}"
+  }
+}

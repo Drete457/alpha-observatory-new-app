@@ -1,0 +1,41 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1795377457462,
+      "tag": "0000_unusual_silverclaw",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1797693995272,
+      "tag": "0001_hard_captain_universe",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1797709349343,
+      "tag": "0002_friendly_harry_osborn",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1797879767208,
+      "tag": "0003_broken_plazm",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "5",
+      "when": 1797943165609,
+      "tag": "0004_ambitious_madrox",
+      "breakpoints": true
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+# Security review/audit reports stay LOCAL only (never published with the repo).
+/docs/security-review-*.md
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+/playwright-report/
+/test-results/
+# build:watch resource samples
+/build-stats.csv
+/tmp/build-monitor.timev
+/testdata/
+/blob-report/
+/playwright/.cache/
+# minted Auth.js JWE fixtures from tests/e2e/global-setup.ts (live session tokens — never commit)
+tests/e2e/.cookies.json
+
+# next.js
+/.next/
+# Phase 12: database backup dumps (user data — never commit)
+/backups/
+# Phase 12: production build for the CWV perf run (playwright.perf.config.ts)
+/.next-perf/
+/out/
+
+# Phase 10: locally stored avatar uploads (user data — never commit).
+# storage/ is the runtime dir served by /api/avatars; public/uploads is the legacy location.
+/storage/
+/public/uploads/
+
+# Phase 11: legacy export + migration artifacts (user data / run outputs — never commit).
+# Test fixtures live under tests/fixtures/firebase-export and ARE committed.
+/data/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files (can opt-in for committing if needed)
+.env*
+!.env.example
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# AI
+.agents
+# Internal security audit / remediation documents — kept locally, never published
+/docs/security-audit-*.md
+/docs/security-remediation-*.md

@@ -1,0 +1,20 @@
+# Security overrides: force patched versions of vulnerable transitive deps
+# (cross-spawn GHSA command/argument injection, esbuild dev-server CORS,
+# minimatch ReDoS / escape / cache-key advisories).
+overrides:
+  'cross-spawn@>=7.0.0 <7.1.2': ^7.1.2
+  'esbuild@<=0.24.2': ^0.25.0
+  'minimatch@>=7.0.0 <11.0.10': ^11.0.20
+
+onlyBuiltDependencies:
+  - esbuild
+  - '@swc/core'
+
+ignoredBuiltDependencies:
+  - sharp
+  - unrs-resolver
+  # @parcel/watcher (next-intl dev extractor): the `install` script only compiles a
+  # fallback from source when no prebuilt exists — platform packages
+  # (@parcel/watcher-linux-x64-glibc/musl, etc.) ship prebuilt N-API binaries that
+  # load fine without any build script (verified: subscribe() round-trip OK).
+  - '@parcel/watcher'

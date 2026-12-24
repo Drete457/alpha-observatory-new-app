@@ -1,0 +1,1099 @@
+{
+  "common": {
+    "app_name": "Alpha Observatory"
+  },
+  "nav": {
+    "primary_label": "Ana gezinme",
+    "menu_open": "Menüyü aç",
+    "user_menu": "Hesap menüsü",
+    "sign_out": "Çıkış yap",
+    "locale_switcher": "Dili değiştir",
+    "theme": {
+      "label": "Renk teması",
+      "light": "Açık",
+      "dark": "Koyu",
+      "system_resolved": "Sistem ({scheme})"
+    },
+    "dashboard": "Panel",
+    "users": "Kullanıcılar",
+    "approvals": "Onaylar",
+    "activities": "Etkinlikler",
+    "reception": "Karşılama",
+    "administration": "Yönetim",
+    "logs": "Denetim kayıtları",
+    "profile": "Profil"
+  },
+  "auth": {
+    "sign_in_title": "Oturum aç",
+    "sign_in_description": "Alpha Observatory'ye erişmek için kuruluşunuzun Google hesabını kullanın.",
+    "continue_google": "Google ile devam et",
+    "switch_account_hint": "Farklı bir hesapla mı oturum açtınız? Önce çıkış yapın.",
+    "provisioned_note": "Hesaplar pasif durumda oluşturulur ve bir yönetici tarafından etkinleştirilir."
+  },
+  "dashboard": {
+    "title": "Panel",
+    "description": "Alpha Observatory'ye hoş geldiniz.",
+    "welcome": "Merhaba, {name}",
+    "account_summary": "Mevcut hesap durumunuz (veritabanından canlı olarak alınır).",
+    "write_access": "Yazma erişimi",
+    "overview": {
+      "section_label": "Yönetici özeti",
+      "heading": "Yönetici özeti",
+      "generated_at": "{time} tarihinde güncellendi · her 30 sn'de yenilenir",
+      "stats": {
+        "users_total": "Kayıtlı kullanıcılar",
+        "users_detail": "{active} aktif · {inactive} pasif · {suspended} askıya alınmış",
+        "pending": "Bekleyen kayıtlar",
+        "pending_oldest": "En eski bekleyen: {date}",
+        "pending_none": "İnceleme bekleyen kayıt yok",
+        "activities_total": "Etkinlikler (tüm zamanlar)",
+        "activities_month": "{month}: {count} etkinlik · {participants} katılım",
+        "reception_total": "Karşılama girişleri (tüm zamanlar)",
+        "reception_month": "{month}: {count} giriş",
+        "new_users_month": "Bu ay yeni kullanıcılar",
+        "new_users_month_detail": "{month} (UTC) içinde kaydolmuş",
+        "audit_total": "Denetim kaydı sayısı",
+        "audit_24h": "Son 24 saatte {count}"
+      },
+      "online": {
+        "title": "Şu anda çevrimiçi",
+        "window_hint": "Son {minutes} dakikada aktif",
+        "empty": "Yakın zamanda başka kimse aktif olmadı."
+      },
+      "health": {
+        "title": "Uygulama sağlığı",
+        "description": "Bu sunucu örneğinin canlı durumu.",
+        "status_ok": "Sağlıklı",
+        "status_down": "Kullanılamıyor",
+        "database": "Veritabanı",
+        "db_latency": "Bağlı · {ms} ms",
+        "uptime": "Çalışma süresi",
+        "uptime_value": "{days}g {hours}s {minutes}d",
+        "app_version": "Uygulama sürümü",
+        "node_version": "Node.js",
+        "environment": "Ortam",
+        "memory": "Bellek (RSS)",
+        "memory_value": "{mb} MB"
+      },
+      "recent": {
+        "title": "Son etkinlikler",
+        "description": "Tarihe göre en son 5 etkinlik.",
+        "empty": "Henüz etkinlik kaydedilmedi."
+      }
+    }
+  },
+  "registration": {
+    "meta_title": "Alpha Observatory'ye katıl",
+    "title": "Kayıt",
+    "description": "Alpha Observatory'ye katılmak için başvurun. Başvurunuz bir yönetici tarafından incelenecektir.",
+    "fields": {
+      "full_name": "Ad soyad",
+      "email": "E-posta",
+      "contact_type": "Katılmak istediğim rol",
+      "gender": "Cinsiyet",
+      "group_age": "Yaş grubu",
+      "occupation": "Meslek",
+      "local_hour": "Yerel saat / uygunluk",
+      "media_contacted": "Bizden nasıl haberdar oldunuz?",
+      "placeholder_optional": "İsteğe bağlı",
+      "placeholder_local_hour": "örn. akşamları (UTC+0)",
+      "placeholder_media": "örn. e-posta, facebook",
+      "media_hint": "Birden fazla öğeyi virgülle ayırın.",
+      "contacted_by": "Sizinle iletişime geçen kişi"
+    },
+    "contacted_by": {
+      "hint": "İsteğe bağlı — varsa sizinle iletişime geçen kişiyi seçin.",
+      "search_placeholder": "Ada göre ara…",
+      "open_list": "Kişi listesini aç",
+      "clear": "Seçilen kişiyi temizle",
+      "loading": "Yükleniyor…",
+      "no_results": "Eşleşen ad yok.",
+      "error": "Liste yüklenemedi. Tekrar deneyin."
+    },
+    "options": {
+      "contact_type": {
+        "volunteer": "Gönüllü",
+        "beneficiary": "Yararlanıcı",
+        "partner": "Ortak",
+        "other": "Diğer"
+      },
+      "gender": {
+        "male": "Erkek",
+        "female": "Kadın",
+        "other": "Diğer",
+        "prefer_not_to_say": "Belirtmek istemiyorum"
+      },
+      "group_age": {
+        "18-25": "18-25",
+        "26-35": "26-35",
+        "36-50": "36-50",
+        "50+": "50+"
+      }
+    },
+    "form": {
+      "submit": "Kaydı gönder",
+      "submitting": "Gönderiliyor…",
+      "turnstile_dev_note": "Güvenlik kontrolü geliştirme ortamında devre dışı (Turnstile anahtarları yapılandırılmadı).",
+      "success": {
+        "title": "Kayıt gönderildi",
+        "description": "Teşekkürler! Kaydınız alındı ve inceleme bekliyor."
+      },
+      "errors": {
+        "generic": "Kayıt başarısız oldu",
+        "VALIDATION_ERROR": "Lütfen vurgulanan alanları düzeltin",
+        "ALREADY_EXISTS": "Bu e-posta ile zaten bir kayıt var",
+        "RATE_LIMIT_EXCEEDED": "Çok fazla deneme",
+        "BOT_DETECTED": "Güvenlik kontrolü başarısız",
+        "INTERNAL_ERROR": "Beklenmeyen bir hata oluştu"
+      }
+    },
+    "success": {
+      "meta_title": "Kayıt alındı",
+      "title": "Teşekkürler!",
+      "description": "Kaydınız alındı ve bir yönetici tarafından incelenecek. Hesabınız etkinleştirildiğinde bilgilendirileceksiniz.",
+      "back_home": "Ana sayfaya dön"
+    }
+  },
+  "users": {
+    "meta_title": "Kullanıcılar",
+    "title": "Kullanıcılar",
+    "description": "Çalışan dizini. Silinmiş kayıtlar varsayılan olarak gizlenir.",
+    "back_to_list": "Kullanıcılara dön",
+    "back_to_record": "Kayda dön",
+    "status": {
+      "active": "Aktif",
+      "inactive": "Pasif",
+      "suspended": "Askıya alınmış"
+    },
+    "filters": {
+      "search_placeholder": "Ad veya e-posta ile ara…",
+      "status": "Durum",
+      "role": "Rol",
+      "country": "Ülke"
+    },
+    "columns": {
+      "full_name": "Ad soyad",
+      "email": "E-posta",
+      "role": "Rol",
+      "status": "Durum",
+      "country": "Ülke",
+      "followed_by": "Takip eden",
+      "created_at": "Oluşturulma"
+    },
+    "actions": {
+      "create": "Yeni kullanıcı",
+      "edit": "Düzenle",
+      "delete": "Sil",
+      "export": "CSV dışa aktar"
+    },
+    "delete": {
+      "success": {
+        "title": "Kullanıcı silindi"
+      },
+      "errors": {
+        "generic": "Kullanıcı silinemedi",
+        "VALIDATION_ERROR": "Geçersiz istek",
+        "FORBIDDEN": "Kullanıcıları silme izniniz yok",
+        "NOT_FOUND": "Kullanıcı bulunamadı",
+        "INVALID_STATE": "Bu kullanıcı silinemez",
+        "RATE_LIMIT_EXCEEDED": "Çok fazla istek",
+        "INTERNAL_ERROR": "Beklenmeyen bir hata oluştu"
+      }
+    },
+    "new": {
+      "meta_title": "Yeni kullanıcı",
+      "title": "Kullanıcı oluştur"
+    },
+    "edit": {
+      "meta_title": "Kullanıcıyı düzenle",
+      "title": "Kullanıcıyı düzenle"
+    },
+    "avatar": {
+      "title": "Kullanıcı fotoğrafı",
+      "file_label": "Kullanıcı fotoğrafı dosyası",
+      "description": "Bu kullanıcı için küçük kare bir görsel (PNG, JPEG, GIF veya WebP) yükleyin.",
+      "choose": "Görsel seç",
+      "upload": "Yükle",
+      "remove": "Kaldır",
+      "hint": "Maksimum boyut: {max} MB.",
+      "pending": "Seçildi: {name}",
+      "preview_alt": "Kullanıcı fotoğrafı önizlemesi",
+      "entity_name": "bu kullanıcının fotoğrafı",
+      "success_upload": "Fotoğraf güncellendi",
+      "success_remove": "Fotoğraf kaldırıldı",
+      "error_too_large": "Görsel, maksimum {max} MB boyutunu aşıyor.",
+      "error_type": "Desteklenmeyen görsel türü. PNG, JPEG, GIF veya WebP kullanın."
+    },
+    "detail": {
+      "meta_title": "Kullanıcı ayrıntıları",
+      "card_title": "Çalışan kartı",
+      "not_set": "Belirtilmemiş",
+      "followed_by": "Takip eden",
+      "country": "Ülke",
+      "local_hour": "Yerel saat / uygunluk",
+      "media_contacted": "İletişim kanalları",
+      "first_activity_date": "İlk etkinlik tarihi",
+      "contacted_by": "İletişimi kuran",
+      "gender": "Cinsiyet",
+      "group_age": "Yaş grubu",
+      "contact_type": "İletişim türü",
+      "occupation": "Meslek",
+      "created_at": "Oluşturulma",
+      "updated_at": "Güncellenme",
+      "social": "Sosyal ağlar"
+    },
+    "form": {
+      "fields": {
+        "full_name": "Ad soyad",
+        "email": "E-posta",
+        "role_id": "Rol",
+        "status": "Durum",
+        "country_id": "Ülke",
+        "followed_by_id": "Takip eden",
+        "contacted_by_id": "İletişimi kuran",
+        "local_hour": "Yerel saat / uygunluk",
+        "media_contacted": "İletişim kanalları",
+        "first_activity_date": "İlk etkinlik tarihi",
+        "gender": "Cinsiyet",
+        "group_age": "Yaş grubu",
+        "occupation": "Meslek",
+        "contact_type": "İletişim türü"
+      },
+      "options": {
+        "status": {
+          "active": "Aktif",
+          "inactive": "Pasif",
+          "suspended": "Askıya alınmış"
+        },
+        "contact_type": {
+          "volunteer": "Gönüllü",
+          "beneficiary": "Yararlanıcı",
+          "partner": "Ortak",
+          "other": "Diğer"
+        },
+        "gender": {
+          "male": "Erkek",
+          "female": "Kadın",
+          "other": "Diğer",
+          "prefer_not_to_say": "Belirtmek istemiyorum"
+        },
+        "group_age": {
+          "18-25": "18-25",
+          "26-35": "26-35",
+          "36-50": "36-50",
+          "50+": "50+"
+        }
+      },
+      "none": "Yok",
+      "placeholder": "Seçin…",
+      "placeholder_media": "örn. e-posta, facebook",
+      "media_hint": "Birden fazla öğeyi virgülle ayırın.",
+      "submit_create": "Kullanıcı oluştur",
+      "submit_edit": "Değişiklikleri kaydet",
+      "submitting": "Kaydediliyor…",
+      "cancel": "İptal",
+      "success": {
+        "create": "Kullanıcı oluşturuldu",
+        "edit": "Kullanıcı güncellendi"
+      },
+      "errors": {
+        "generic": "Kullanıcı kaydedilemedi",
+        "VALIDATION_ERROR": "Lütfen vurgulanan alanları düzeltin",
+        "ALREADY_EXISTS": "Bu e-posta zaten kullanılıyor",
+        "FORBIDDEN": "Kullanıcıları yönetme izniniz yok",
+        "NOT_FOUND": "Kullanıcı bulunamadı",
+        "INVALID_STATE": "Bu değişikliğe izin verilmiyor",
+        "RATE_LIMIT_EXCEEDED": "Çok fazla istek. Lütfen yavaşlayın.",
+        "INTERNAL_ERROR": "Beklenmeyen bir hata oluştu"
+      }
+    }
+  },
+  "approvals": {
+    "meta_title": "Onaylar",
+    "title": "Bekleyen kayıtlar",
+    "description": "İnceleme bekleyen açık başvurular. Yalnızca bekleyen kayıtlar listelenir.",
+    "back_to_list": "Onaylara dön",
+    "email_conflict": "E-posta zaten kullanıcılarda mevcut",
+    "cancel": "İptal",
+    "submitting": "Kaydediliyor…",
+    "status": {
+      "pending": "Bekliyor",
+      "approved": "Onaylandı",
+      "rejected": "Reddedildi"
+    },
+    "filters": {
+      "search_placeholder": "Ad veya e-posta ile ara…"
+    },
+    "columns": {
+      "full_name": "Ad soyad",
+      "email": "E-posta",
+      "contact_type": "İletişim türü",
+      "proposed_role": "Önerilen rol",
+      "submitted_at": "Gönderilme"
+    },
+    "actions": {
+      "approve": "Onayla",
+      "reject": "Reddet",
+      "review": "İncele"
+    },
+    "approve": {
+      "title": "{name} onaylansın mı?",
+      "description": "Bu başvurudan yeni bir aktif kullanıcı oluşturulacak ve kayıt onaylandı olarak işaretlenecek. Her iki değişiklik tek bir işlemde gerçekleşir.",
+      "notes_label": "İnceleme notları (isteğe bağlı)",
+      "confirm": "Onayla",
+      "success": "Kayıt onaylandı"
+    },
+    "reject": {
+      "title": "{name} reddedilsin mi?",
+      "description": "Kayıt reddedildi olarak işaretlenecek. Bir gerekçe zorunludur ve denetim kaydına işlenir.",
+      "notes_label": "Ret gerekçesi (zorunlu)",
+      "confirm": "Reddet",
+      "success": "Kayıt reddedildi"
+    },
+    "detail": {
+      "meta_title": "Kayıt ayrıntıları",
+      "card_title": "Başvuru",
+      "not_set": "Belirtilmemiş",
+      "contact_type": "İletişim türü",
+      "gender": "Cinsiyet",
+      "group_age": "Yaş grubu",
+      "occupation": "Meslek",
+      "local_hour": "Yerel saat / uygunluk",
+      "media_contacted": "İletişim kanalları",
+      "first_activity_date": "İlk etkinlik tarihi",
+      "country": "Ülke",
+      "followed_by": "Takip eden",
+      "contacted_by": "İletişimi kuran",
+      "reviewed_at": "İncelenme",
+      "reviewed_by": "İnceleyen",
+      "review_notes": "İnceleme notları",
+      "promoted_to_user": "Oluşturulan kullanıcı",
+      "role_fallback": "Read (varsayılan)",
+      "social": "Sosyal ağlar"
+    },
+    "options": {
+      "contact_type": {
+        "volunteer": "Gönüllü",
+        "beneficiary": "Yararlanıcı",
+        "partner": "Ortak",
+        "other": "Diğer"
+      },
+      "gender": {
+        "male": "Erkek",
+        "female": "Kadın",
+        "other": "Diğer",
+        "prefer_not_to_say": "Belirtmek istemiyorum"
+      },
+      "group_age": {
+        "18-25": "18-25",
+        "26-35": "26-35",
+        "36-50": "36-50",
+        "50+": "50+"
+      }
+    },
+    "errors": {
+      "generic": "Kayıt işlenemedi",
+      "VALIDATION_ERROR": "Lütfen vurgulanan alanları düzeltin",
+      "ALREADY_EXISTS": "Bu e-posta ile bir kullanıcı zaten var",
+      "FORBIDDEN": "Kayıtları inceleme izniniz yok",
+      "NOT_FOUND": "Kayıt bulunamadı",
+      "INVALID_STATE": "Bu kayıt zaten incelendi",
+      "RATE_LIMIT_EXCEEDED": "Çok fazla istek. Lütfen yavaşlayın.",
+      "INTERNAL_ERROR": "Beklenmeyen bir hata oluştu"
+    }
+  },
+  "activities": {
+    "meta_title": "Etkinlikler",
+    "title": "Etkinlikler",
+    "description": "Etkinlik ve organizasyonların katılımcılarıyla birlikte kayıtları.",
+    "back_to_list": "Etkinliklere dön",
+    "cancel": "İptal",
+    "submitting": "Kaydediliyor…",
+    "columns": {
+      "title": "Başlık",
+      "type": "Tür",
+      "date": "Tarih",
+      "participants": "Katılımcılar",
+      "created_at": "Oluşturulma"
+    },
+    "filters": {
+      "search_placeholder": "Başlıkla ara…",
+      "type": "Etkinlik türü",
+      "date_from": "Başlangıç",
+      "date_to": "Bitiş"
+    },
+    "actions": {
+      "create": "Yeni etkinlik",
+      "edit": "Düzenle",
+      "delete": "Sil"
+    },
+    "form": {
+      "fields": {
+        "activity_type_id": "Etkinlik türü",
+        "activity_date": "Etkinlik tarihi",
+        "title": "Başlık",
+        "notes": "Notlar"
+      },
+      "placeholder": "Seçin…",
+      "submit_create": "Etkinlik oluştur",
+      "submit_edit": "Değişiklikleri kaydet",
+      "submitting": "Kaydediliyor…",
+      "cancel": "İptal",
+      "success": {
+        "create": "Etkinlik oluşturuldu",
+        "edit": "Etkinlik güncellendi"
+      },
+      "errors": {
+        "generic": "Etkinlik kaydedilemedi",
+        "VALIDATION_ERROR": "Lütfen vurgulanan alanları düzeltin",
+        "ALREADY_EXISTS": "Bu kayıt zaten mevcut",
+        "FORBIDDEN": "Etkinlikleri yönetme izniniz yok",
+        "NOT_FOUND": "Etkinlik bulunamadı",
+        "INVALID_STATE": "Seçilen etkinlik türü pasif",
+        "RATE_LIMIT_EXCEEDED": "Çok fazla istek. Lütfen yavaşlayın.",
+        "INTERNAL_ERROR": "Beklenmeyen bir hata oluştu"
+      }
+    },
+    "new": {
+      "meta_title": "Yeni etkinlik",
+      "title": "Yeni etkinlik"
+    },
+    "edit": {
+      "meta_title": "Etkinliği düzenle",
+      "title": "Etkinliği düzenle"
+    },
+    "detail": {
+      "meta_title": "Etkinlik ayrıntıları",
+      "card_title": "Etkinlik",
+      "type": "Tür",
+      "activity_date": "Etkinlik tarihi",
+      "participants_count": "Katılımcılar",
+      "created_at": "Oluşturulma",
+      "updated_at": "Güncellenme",
+      "notes": "Notlar",
+      "back": "Etkinliğe dön"
+    },
+    "delete": {
+      "success": {
+        "title": "Etkinlik silindi"
+      },
+      "errors": {
+        "generic": "Etkinlik silinemedi",
+        "FORBIDDEN": "Etkinlikleri silme izniniz yok",
+        "NOT_FOUND": "Etkinlik bulunamadı",
+        "INVALID_STATE": "Bu etkinlik zaten silindi",
+        "RATE_LIMIT_EXCEEDED": "Çok fazla istek. Lütfen yavaşlayın.",
+        "INTERNAL_ERROR": "Beklenmeyen bir hata oluştu"
+      }
+    },
+    "participants": {
+      "title": "Katılımcılar",
+      "columns": {
+        "user": "Katılımcı",
+        "email": "E-posta",
+        "attended_at": "Katılım",
+        "notes": "Notlar"
+      },
+      "add": {
+        "user_label": "Çalışan ekle",
+        "notes_label": "Notlar (isteğe bağlı)",
+        "submit": "Katılımcı ekle",
+        "submitting": "Ekleniyor…",
+        "success": "Katılımcı eklendi",
+        "errors": {
+          "generic": "Katılımcı eklenemedi",
+          "VALIDATION_ERROR": "Lütfen vurgulanan alanları düzeltin",
+          "ALREADY_EXISTS": "Bu kullanıcı zaten katılımcı",
+          "FORBIDDEN": "Katılımcıları yönetme izniniz yok",
+          "NOT_FOUND": "Etkinlik bulunamadı",
+          "INVALID_STATE": "Bu etkinlik silindi",
+          "RATE_LIMIT_EXCEEDED": "Çok fazla istek. Lütfen yavaşlayın.",
+          "INTERNAL_ERROR": "Beklenmeyen bir hata oluştu"
+        }
+      },
+      "remove": {
+        "label": "Katılımcıyı kaldır",
+        "success": "Katılımcı kaldırıldı",
+        "errors": {
+          "generic": "Katılımcı kaldırılamadı",
+          "FORBIDDEN": "Katılımcıları yönetme izniniz yok",
+          "NOT_FOUND": "Bu etkinlikte katılımcı bulunamadı",
+          "RATE_LIMIT_EXCEEDED": "Çok fazla istek. Lütfen yavaşlayın.",
+          "INTERNAL_ERROR": "Beklenmeyen bir hata oluştu"
+        }
+      }
+    },
+    "types": {
+      "meta_title": "Etkinlik türleri",
+      "title": "Etkinlik türleri",
+      "description": "Etkinlik türleri kataloğu. Yalnızca yöneticiler değiştirebilir.",
+      "active": "Aktif",
+      "inactive": "Pasif",
+      "dialog": {
+        "description": "Adlar benzersiz olmalıdır. Etkinlikler hâlâ bu türe başvuruyorsa silme reddedilir."
+      },
+      "fields": {
+        "name": "Ad",
+        "description": "Açıklama",
+        "is_active": "Aktif (yeni etkinlikler için kullanılabilir)"
+      },
+      "columns": {
+        "name": "Ad",
+        "description": "Açıklama",
+        "status": "Durum",
+        "usage": "Etkinlikler",
+        "created_at": "Oluşturulma"
+      },
+      "actions": {
+        "create": "Yeni tür",
+        "edit": "Düzenle",
+        "activate": "Etkinleştir",
+        "deactivate": "Devre dışı bırak",
+        "delete": "Sil"
+      },
+      "create": {
+        "title": "Yeni etkinlik türü",
+        "confirm": "Oluştur",
+        "success": "Etkinlik türü oluşturuldu"
+      },
+      "edit": {
+        "title": "Etkinlik türünü düzenle",
+        "confirm": "Kaydet",
+        "success": "Etkinlik türü güncellendi"
+      },
+      "activate": {
+        "success": "Etkinlik türü etkinleştirildi"
+      },
+      "deactivate": {
+        "success": "Etkinlik türü devre dışı bırakıldı"
+      },
+      "delete": {
+        "success": "Etkinlik türü silindi",
+        "errors": {
+          "generic": "Etkinlik türü silinemedi",
+          "FORBIDDEN": "Etkinlik türlerini yalnızca yöneticiler yönetebilir",
+          "NOT_FOUND": "Etkinlik türü bulunamadı",
+          "INVALID_STATE": "Bu etkinlik türü mevcut etkinlikler tarafından kullanılıyor",
+          "RATE_LIMIT_EXCEEDED": "Çok fazla istek. Lütfen yavaşlayın.",
+          "INTERNAL_ERROR": "Beklenmeyen bir hata oluştu"
+        }
+      },
+      "errors": {
+        "generic": "Etkinlik türü kaydedilemedi",
+        "VALIDATION_ERROR": "Lütfen vurgulanan alanları düzeltin",
+        "ALREADY_EXISTS": "Bu adda bir etkinlik türü zaten var",
+        "FORBIDDEN": "Etkinlik türlerini yalnızca yöneticiler yönetebilir",
+        "NOT_FOUND": "Etkinlik türü bulunamadı",
+        "INVALID_STATE": "Bu etkinlik türü mevcut etkinlikler tarafından kullanılıyor",
+        "RATE_LIMIT_EXCEEDED": "Çok fazla istek. Lütfen yavaşlayın.",
+        "INTERNAL_ERROR": "Beklenmeyen bir hata oluştu"
+      }
+    }
+  },
+  "reception": {
+    "meta_title": "Karşılama kaydı",
+    "title": "Karşılama kaydı",
+    "description": "Kim, ne zaman ve neden geldi. Girişler kaydedildikten sonra değiştirilemez.",
+    "back_to_list": "Karşılama kaydına dön",
+    "kind": {
+      "registered": "Kayıtlı",
+      "visitor": "Ziyaretçi"
+    },
+    "columns": {
+      "entry_date": "Giriş saati",
+      "who": "Kim",
+      "purpose": "Amaç",
+      "kind": "Tür",
+      "created_by": "Kaydeden"
+    },
+    "filters": {
+      "search_placeholder": "Ziyaretçi, amaç, not ara…",
+      "date_from": "Başlangıç",
+      "date_to": "Bitiş"
+    },
+    "actions": {
+      "create": "Hızlı giriş",
+      "back_to_log": "Kayda dön"
+    },
+    "new": {
+      "meta_title": "Hızlı karşılama girişi",
+      "title": "Hızlı karşılama girişi",
+      "description": "Bir çalışan ziyaretini veya randevusuz bir ziyaretçiyi kaydedin. Kayıtlı bir kullanıcı seçin veya ziyaretçi adını yazın — en az biri zorunludur."
+    },
+    "detail": {
+      "meta_title": "Karşılama girişi",
+      "title": "Karşılama girişi",
+      "title_fallback": "Karşılama girişi",
+      "entry_date": "Giriş saati",
+      "visitor_name": "Ziyaretçi",
+      "purpose": "Amaç",
+      "notes": "Notlar",
+      "created_at": "Kayıt zamanı",
+      "created_by": "Kaydeden",
+      "user": "Çalışan"
+    },
+    "form": {
+      "fields": {
+        "entry_date": "Giriş saati",
+        "user_id": "Kayıtlı kullanıcı",
+        "visitor_name": "Ziyaretçi adı",
+        "visitor_name_placeholder": "Randevusuz ziyaretçi…",
+        "purpose": "Amaç",
+        "notes": "Notlar"
+      },
+      "placeholder": "Bir kullanıcı seçin…",
+      "identity_hint": "Kayıtlı bir kullanıcı veya ziyaretçi adı gereklidir.",
+      "submit": "Girişi kaydet",
+      "back_to_log": "Kayda dön",
+      "success": {
+        "create": "Karşılama girişi kaydedildi"
+      },
+      "errors": {
+        "generic": "Giriş kaydedilemedi",
+        "VALIDATION_ERROR": "Lütfen vurgulanan alanları düzeltin",
+        "FORBIDDEN": "Karşılama girişi kaydetme izniniz yok",
+        "NOT_FOUND": "Karşılama girişi bulunamadı",
+        "INVALID_STATE": "Giriş mevcut durumda kaydedilemez",
+        "RATE_LIMIT_EXCEEDED": "Çok fazla istek. Lütfen yavaşlayın.",
+        "INTERNAL_ERROR": "Beklenmeyen bir hata oluştu"
+      }
+    }
+  },
+  "administration": {
+    "meta_title": "Yönetim",
+    "title": "Yönetim",
+    "description": "Uygulama ayarları ve rol izinleri.",
+    "back_to_administration": "Yönetime dön",
+    "cancel": "İptal",
+    "submitting": "Kaydediliyor…",
+    "sections": {
+      "settings": {
+        "title": "Uygulama ayarları",
+        "description": "Harici erişim token'ları ve ülke listesi.",
+        "open": "Ayarları yönet"
+      },
+      "roles": {
+        "title": "Roller ve izinler",
+        "description": "Rol matrisini görüntüleyin. İzinleri yalnızca yöneticiler düzenleyebilir.",
+        "open": "Rolleri görüntüle"
+      },
+      "countries": {
+        "title": "Ülkeler",
+        "description": "Kullanıcı profillerinde kullanılan referans listesi.",
+        "open": "Ayarları aç"
+      }
+    },
+    "settings": {
+      "meta_title": "Ayarlar",
+      "title": "Ayarlar",
+      "description": "Harici erişim token'ları ve ülke listesi.",
+      "generic_title": "Harici erişim",
+      "hint": "Anahtarlar otomatik olarak küçük harfe çevrilir. Değişiklikler denetim kaydına işlenir.",
+      "dialog": {
+        "description": "Değerler seçilen türe göre doğrulanır."
+      },
+      "columns": {
+        "id": "Anahtar",
+        "type": "Tür",
+        "value": "Değer",
+        "description": "Açıklama",
+        "updated_at": "Son güncelleme"
+      },
+      "actions": {
+        "create": "Yeni ayar",
+        "edit": "Ayarı düzenle",
+        "delete": "Ayarı sil"
+      },
+      "create": {
+        "title": "Yeni ayar"
+      },
+      "edit": {
+        "title": "Ayarı düzenle"
+      },
+      "form": {
+        "fields": {
+          "id": "Anahtar",
+          "type": "Tür",
+          "value": "Değer",
+          "description": "Açıklama"
+        },
+        "types": {
+          "string": "Metin",
+          "number": "Sayı",
+          "boolean": "Evet / Hayır",
+          "json": "JSON"
+        },
+        "value_placeholder": "Bir değer seçin",
+        "id_hint": "Mevcut anahtarlar kaydedilen değerle üzerine yazılır.",
+        "submit": {
+          "create": "Oluştur",
+          "edit": "Kaydet"
+        },
+        "success": {
+          "create": "Ayar oluşturuldu",
+          "edit": "Ayar kaydedildi"
+        },
+        "errors": {
+          "VALIDATION_ERROR": "Geçersiz veri",
+          "UNAUTHORIZED": "Oturumunuz sona erdi. Yeniden oturum açın.",
+          "FORBIDDEN": "Ayarları yalnızca yöneticiler yönetebilir.",
+          "NOT_FOUND": "Ayar bulunamadı",
+          "RATE_LIMIT_EXCEEDED": "Çok fazla istek. Lütfen yavaşlayın.",
+          "INTERNAL_ERROR": "Beklenmeyen hata. Tekrar deneyin.",
+          "generic": "Ayar kaydedilemedi"
+        }
+      },
+      "delete": {
+        "success": "Ayar silindi",
+        "errors": {
+          "NOT_FOUND": "Ayar bulunamadı",
+          "FORBIDDEN": "Ayarları yalnızca yöneticiler silebilir.",
+          "generic": "Ayar silinemedi"
+        }
+      }
+    },
+    "countries": {
+      "title": "Ülkeler",
+      "description": "Referans ülkeleri oluşturun, düzenleyin, etkinleştirin veya kaldırın.",
+      "hint": "Bir ülkeyi kaldırmak, ona başvuran kullanıcıların ülke atamasını kaldırır.",
+      "active": "Aktif",
+      "inactive": "Pasif",
+      "dialog": {
+        "description": "ISO 3166-1 alpha-2 kodu, otomatik olarak büyük harfe çevrilir."
+      },
+      "columns": {
+        "name": "Ad",
+        "code": "Kod",
+        "timezone": "Saat dilimi",
+        "status": "Durum",
+        "usage": "Kullanıcılar"
+      },
+      "actions": {
+        "create": "Yeni ülke",
+        "edit": "Ülkeyi düzenle",
+        "activate": "Ülkeyi etkinleştir",
+        "deactivate": "Ülkeyi devre dışı bırak",
+        "delete": "Ülkeyi sil"
+      },
+      "create": {
+        "title": "Yeni ülke",
+        "confirm": "Oluştur",
+        "success": "Ülke oluşturuldu"
+      },
+      "edit": {
+        "title": "Ülkeyi düzenle",
+        "confirm": "Kaydet",
+        "success": "Ülke kaydedildi"
+      },
+      "activate": {
+        "success": "Ülke etkinleştirildi"
+      },
+      "deactivate": {
+        "success": "Ülke devre dışı bırakıldı"
+      },
+      "fields": {
+        "name": "Ad",
+        "code": "Kod",
+        "timezone": "Saat dilimi",
+        "timezone_hint": "IANA adı, örn. Europe/Istanbul",
+        "is_active": "Aktif"
+      },
+      "errors": {
+        "VALIDATION_ERROR": "Geçersiz veri",
+        "ALREADY_EXISTS": "Bu kodla bir ülke zaten var.",
+        "UNAUTHORIZED": "Oturumunuz sona erdi. Yeniden oturum açın.",
+        "FORBIDDEN": "Ülkeleri yalnızca yöneticiler yönetebilir.",
+        "NOT_FOUND": "Ülke bulunamadı",
+        "RATE_LIMIT_EXCEEDED": "Çok fazla istek. Lütfen yavaşlayın.",
+        "INTERNAL_ERROR": "Beklenmeyen hata. Tekrar deneyin.",
+        "generic": "Ülke kaydedilemedi"
+      },
+      "delete": {
+        "success": "Ülke silindi",
+        "errors": {
+          "NOT_FOUND": "Ülke bulunamadı",
+          "FORBIDDEN": "Ülkeleri yalnızca yöneticiler silebilir.",
+          "generic": "Ülke silinemedi"
+        }
+      },
+      "search_label": "Ülke ara",
+      "search_placeholder": "Ad, kod veya saat dilimi ile ara…"
+    },
+    "roles": {
+      "meta_title": "Roller ve izinler",
+      "title": "Roller ve izinler",
+      "description": "Her rolün hangi izinleri verdiği.",
+      "hint_edit": "İzinleri değiştirin ve kaydedin. Değişiklikler bir sonraki işlemde geçerli olur ve denetim kaydına işlenir.",
+      "hint_readonly": "Salt okunur görünüm. İzinleri yalnızca yöneticiler değiştirebilir.",
+      "loading": "Roller yükleniyor…",
+      "system_badge": "Sistem",
+      "discard": "Vazgeç",
+      "save": {
+        "label": "Değişiklikleri kaydet",
+        "success": "İzinler güncellendi"
+      },
+      "errors": {
+        "VALIDATION_ERROR": "Geçersiz veri",
+        "UNAUTHORIZED": "Oturumunuz sona erdi. Yeniden oturum açın.",
+        "FORBIDDEN": "İzinleri yalnızca yöneticiler düzenleyebilir.",
+        "NOT_FOUND": "Rol veya izin bulunamadı.",
+        "INVALID_STATE": "İşlem reddedildi.",
+        "RATE_LIMIT_EXCEEDED": "Çok fazla istek. Lütfen yavaşlayın.",
+        "INTERNAL_ERROR": "Beklenmeyen hata. Tekrar deneyin.",
+        "generic": "İzinler kaydedilemedi"
+      }
+    },
+    "tokens": {
+      "title": "Harici erişim",
+      "description": "Harici salt okunur sorgular için erişim token'ları (AI/otomasyon). Token'lar en fazla 7 gün sonra sona erer; süresi dolan token'lar 3 gün sonra otomatik olarak kaldırılır.",
+      "hint": "Token değeri yalnızca oluşturulurken bir kez gösterilir. Güvenli bir yerde saklayın — geri getirilemez.",
+      "active": "Aktif",
+      "expired": "Süresi doldu",
+      "cancel": "İptal",
+      "generating": "Oluşturuluyor…",
+      "copy_failed": "Kopyalanamadı — token metnini elle seçin.",
+      "columns": {
+        "name": "Ad",
+        "token": "Token",
+        "description": "Açıklama",
+        "expires_at": "Son kullanma",
+        "last_used_at": "Son kullanım",
+        "created_at": "Oluşturulma"
+      },
+      "fields": {
+        "name": "Ad",
+        "name_placeholder": "örn. Sahibin AI asistanı",
+        "description": "Açıklama",
+        "description_placeholder": "Bu token'ı ne kullanacak…",
+        "ttl_days": "Geçerlilik (gün)",
+        "ttl_hint": "1 ile {max} gün arasında."
+      },
+      "actions": {
+        "generate": "Token oluştur",
+        "delete": "Token'ı sil"
+      },
+      "generate": {
+        "title": "Erişim token'ı oluştur",
+        "description": "Token'a bir ad verin, amacını açıklayın ve en fazla 7 günlük bir geçerlilik seçin. Değer sunucu tarafından oluşturulur.",
+        "submit": "Token oluştur",
+        "created_hint": "Token oluşturuldu. Şimdi kopyalayın — yalnızca bu kez gösterilecek.",
+        "token_label": "Erişim token'ı",
+        "copy": "Token'ı kopyala",
+        "show_once_warning": "Bu değer bir daha asla gösterilmeyecek. Kaybederseniz token'ı silin ve yenisini oluşturun.",
+        "done": "Tamam",
+        "copy_prompt": "Token'lı AI istemini kopyala",
+        "prompt_copied": "AI istemi kopyalandı",
+        "copy_prompt_hint": "AI asistanınıza yapıştırmaya hazır istemin tamamını, bu token son satıra yerleştirilmiş olarak kopyalar.",
+        "prompt_copy_failed": "İstem kopyalanamadı — README'deki şablonu kullanın."
+      },
+      "delete": {
+        "success": "Token silindi",
+        "errors": {
+          "generic": "Token silinemedi",
+          "NOT_FOUND": "Token bulunamadı",
+          "FORBIDDEN": "Erişim token'larını yalnızca yöneticiler yönetebilir.",
+          "UNAUTHORIZED": "Oturumunuz sona erdi. Yeniden oturum açın.",
+          "RATE_LIMIT_EXCEEDED": "Çok fazla istek. Lütfen yavaşlayın.",
+          "INTERNAL_ERROR": "Beklenmeyen hata. Tekrar deneyin."
+        }
+      },
+      "errors": {
+        "generic": "Token oluşturulamadı",
+        "VALIDATION_ERROR": "Lütfen vurgulanan alanları düzeltin",
+        "FORBIDDEN": "Erişim token'larını yalnızca yöneticiler yönetebilir.",
+        "UNAUTHORIZED": "Oturumunuz sona erdi. Yeniden oturum açın.",
+        "RATE_LIMIT_EXCEEDED": "Çok fazla istek. Lütfen yavaşlayın.",
+        "INTERNAL_ERROR": "Beklenmeyen hata. Tekrar deneyin."
+      },
+      "api_hint": "Salt okunur uç nokta: GET /api/external/{users|activities|countries}, Authorization: Bearer <token> başlığı ile."
+    },
+    "social_networks": {
+      "title": "Sosyal ağlar",
+      "description": "Yeni sosyal ağlar ekleyin veya eskilerini devre dışı bırakın. Ağlar asla silinmez veya yeniden adlandırılmaz — mevcut kullanıcı kayıtları anlamını korur.",
+      "hint": "Devre dışı bırakmak bir ağı yeni seçimlerden gizler; kayıtlı kullanıcı adları korunur.",
+      "active": "Etkin",
+      "inactive": "Devre dışı",
+      "dialog_description": "Ad oluşturulduktan sonra kalıcıdır — yeniden adlandırılamaz veya silinemez.",
+      "columns": {
+        "name": "Ad",
+        "status": "Durum",
+        "usage": "Kullanıcılar"
+      },
+      "actions": {
+        "create": "Yeni ağ",
+        "activate": "Ağı etkinleştir",
+        "deactivate": "Ağı devre dışı bırak"
+      },
+      "create": {
+        "title": "Yeni sosyal ağ",
+        "confirm": "Oluştur",
+        "success": "Sosyal ağ oluşturuldu"
+      },
+      "activate": {
+        "success": "Sosyal ağ etkinleştirildi"
+      },
+      "deactivate": {
+        "success": "Sosyal ağ devre dışı bırakıldı"
+      },
+      "fields": {
+        "name": "Ad",
+        "is_active": "Etkin"
+      },
+      "errors": {
+        "VALIDATION_ERROR": "Geçersiz veri",
+        "ALREADY_EXISTS": "Bu adda bir ağ zaten var.",
+        "UNAUTHORIZED": "Oturumunuz sona erdi. Tekrar giriş yapın.",
+        "FORBIDDEN": "Sosyal ağları yalnızca yöneticiler yönetebilir.",
+        "NOT_FOUND": "Sosyal ağ bulunamadı",
+        "RATE_LIMIT_EXCEEDED": "Çok fazla istek. Lütfen yavaşlayın.",
+        "INTERNAL_ERROR": "Beklenmeyen hata. Tekrar deneyin.",
+        "generic": "Sosyal ağ kaydedilemedi"
+      }
+    }
+  },
+  "logs": {
+    "meta_title": "Denetim kayıtları",
+    "title": "Denetim kayıtları",
+    "description": "Yetkili işlemlerin değiştirilemez izi. Yüklerdeki hassas alanlar maskelenir.",
+    "columns": {
+      "occurred_at": "Ne zaman",
+      "action": "İşlem",
+      "user": "Kullanıcı",
+      "entity": "Varlık",
+      "ip": "IP"
+    },
+    "actions": {
+      "view_payload": "Yükü görüntüle",
+      "create": "Oluşturma",
+      "update": "Güncelleme",
+      "delete": "Silme",
+      "approve": "Onay",
+      "reject": "Ret",
+      "login": "Giriş",
+      "logout": "Çıkış",
+      "export": "Dışa aktarma",
+      "import": "İçe aktarma"
+    },
+    "filters": {
+      "action": "İşlem",
+      "user": "Kullanıcı",
+      "entity_type": "Varlık",
+      "date_from": "Başlangıç",
+      "date_to": "Bitiş"
+    },
+    "dialog": {
+      "title": "Denetim girişi",
+      "description": "Bu denetim girişinin tam istek bağlamı.",
+      "fields": {
+        "occurred_at": "Gerçekleşme",
+        "action": "İşlem",
+        "user": "Kullanıcı",
+        "entity": "Varlık",
+        "ip": "IP adresi",
+        "user_agent": "User agent"
+      },
+      "payload": {
+        "previous": "Önceki veriler",
+        "new": "Yeni veriler"
+      },
+      "masking_note": "Hassas değerler (örn. e-postalar) görüntülenmeden önce sunucu tarafında maskelenir.",
+      "close": "Kapat"
+    }
+  },
+  "profile": {
+    "meta_title": "Profilim",
+    "title": "Profilim",
+    "description": "Kendi verilerinizi görüntüleyin ve düzenleyin. Rol, durum ve e-posta yöneticiler tarafından yönetilir.",
+    "readonly": {
+      "title": "Hesap",
+      "email": "E-posta",
+      "role": "Rol",
+      "status": "Durum",
+      "followed_by": "Takip eden",
+      "contacted_by": "İletişimi kuran",
+      "created_at": "Üyelik başlangıcı",
+      "updated_at": "Son güncelleme",
+      "note": "Bu alanlar salt okunurdur: e-postanız Google oturum açma adresinizdir; rol/durum değişiklikleri yönetim üzerinden yapılır."
+    },
+    "avatar": {
+      "title": "Profil fotoğrafı",
+      "file_label": "Profil fotoğrafı dosyası",
+      "description": "Küçük kare bir görsel yükleyin (PNG, JPEG, GIF veya WebP).",
+      "choose": "Görsel seç",
+      "upload": "Yükle",
+      "remove": "Kaldır",
+      "hint": "En fazla boyut: {max} MB.",
+      "pending": "Seçildi: {name}",
+      "preview_alt": "Profil fotoğrafı önizlemesi",
+      "entity_name": "profil fotoğrafınız",
+      "success_upload": "Fotoğraf güncellendi",
+      "success_remove": "Fotoğraf kaldırıldı",
+      "error_too_large": "Görsel, {max} MB'lık en fazla boyutu aşıyor.",
+      "error_type": "Desteklenmeyen görsel türü. PNG, JPEG, GIF veya WebP kullanın."
+    },
+    "form": {
+      "title": "Kişisel veriler",
+      "submitting": "Kaydediliyor...",
+      "success": "Profil güncellendi"
+    },
+    "errors": {
+      "generic": "Profiliniz kaydedilemedi",
+      "VALIDATION_ERROR": "Lütfen vurgulanan alanları düzeltin",
+      "FORBIDDEN": "Profilinizi yönetme izniniz yok",
+      "NOT_FOUND": "Hesabınız bulunamadı",
+      "RATE_LIMIT_EXCEEDED": "Çok fazla istek. Lütfen yavaşlayın.",
+      "INTERNAL_ERROR": "Beklenmeyen bir hata oluştu"
+    },
+    "sessions": {
+      "title": "Oturumlar",
+      "description": "Hesabınızın tüm cihazlardaki etkin oturumlarını sonlandırın. Bu cihaz dahil yeniden giriş yapmanız gerekir.",
+      "button": "Her yerde oturumu kapat",
+      "confirm_title": "Her yerde oturum kapatılsın mı?",
+      "confirm_description": "Bu oturum dahil hesabınızın tüm oturumları sonlandırılacak. Hesabınıza başka birinin eriştiğinden şüpheleniyorsanız bunu kullanın.",
+      "confirm_action": "Her yerde oturumu kapat",
+      "success": "Tüm oturumlar iptal edildi",
+      "error": "Oturumlar iptal edilemedi. Tekrar deneyin."
+    }
+  },
+  "suspended": {
+    "title": "Hesap askıya alındı",
+    "description": "Hesabınız bir yönetici tarafından askıya alındı. Bunun bir hata olduğunu düşünüyorsanız destekle iletişime geçin."
+  },
+  "pending_approval": {
+    "title": "Etkinleştirme bekleniyor",
+    "description": "Hesabınız oluşturuldu ve bir yönetici tarafından etkinleştirilmeyi bekliyor."
+  },
+  "table": {
+    "empty": "Veri yok",
+    "loading": "Yükleniyor…",
+    "previous": "Önceki",
+    "next": "Sonraki",
+    "page_indicator": "Sayfa {page}",
+    "last_page": "Son sayfa",
+    "search_placeholder": "Ara…",
+    "all": "Tümü",
+    "apply_filters": "Filtreleri uygula",
+    "clear_filters": "Temizle",
+    "confirm_title": "Silmeyi onayla",
+    "confirm_delete_description": "{entityName} öğesini silmek istediğinizden emin misiniz?",
+    "confirm_delete": "Sil",
+    "cancel": "İptal"
+  },
+  "errors": {
+    "unexpected_title": "Bir şeyler ters gitti",
+    "unexpected_description": "Beklenmeyen bir hata oluştu. Tekrar deneyin; devam ederse bir yöneticiyle iletişime geçin.",
+    "unexpected_description_ref": "Beklenmeyen bir hata oluştu (ref: {digest}). Devam ederse bir yöneticiyle iletişime geçin.",
+    "boundary_title": "Bir şeyler ters gitti",
+    "boundary_description": "Beklenmeyen bir hata oluştu. Tekrar deneyin; devam ederse bir yöneticiyle iletişime geçin.",
+    "boundary_description_ref": "Beklenmeyen bir hata oluştu. Tekrar deneyin; devam ederse bir yöneticiyle iletişime geçin. (ref: {digest})",
+    "try_again": "Tekrar dene"
+  },
+  "toast": {},
+  "social": {
+    "label": "Sosyal ağlar",
+    "select_placeholder": "Ağları seçin…",
+    "hint": "Bir veya daha fazla ağ seçin ve kullanıcı adınızı ya da telefon numaranızı girin. Boş bırakılan seçim kaydedilmez.",
+    "handle_placeholder": "İletişim",
+    "remove": "{network} kaldır"
+  }
+}

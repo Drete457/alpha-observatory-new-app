@@ -1,0 +1,61 @@
+[
+  {
+    "id": "fb_pr_001",
+    "fullName": "lucia moreno",
+    "email": "Lucia.Moreno@Example.test",
+    "followedBy": "fb_u_001",
+    "country": "PT",
+    "localHour": "09:00",
+    "mediaContacted": ["Email", "Instagram"],
+    "firstActivityDate": null,
+    "contactedBy": "fb_u_002",
+    "gender": "f",
+    "groupAge": "18a25",
+    "occupation": "Student",
+    "contactType": "beneficiário",
+    "role": "Read",
+    "status": "pending",
+    "submittedAt": 1699000000000,
+    "ipAddress": "203.0.113.7",
+    "userAgent": "Mozilla/5.0 (Phase 11 fixture)",
+    "reviewNotes": "called back"
+  },
+  {
+    "id": "fb_pr_002",
+    "fullName": "Toni Barros",
+    "email": "toni.barros@example.test",
+    "country": "Portugal",
+    "gender": "x",
+    "groupAge": "18-25",
+    "contactType": "vol",
+    "status": "approved",
+    "submittedAt": "2023-10-01T08:00:00Z",
+    "ipAddress": "2001:db8::1",
+    "reviewedBy": "fb_u_001",
+    "reviewedAt": 1696240000000,
+    "reviewNotes": "ok",
+    "promotedToUser": "fb_u_003"
+  },
+  {
+    "id": "fb_pr_003",
+    "fullName": "sofia ferreira",
+    "email": "sofia.ferreira@example.test",
+    "country": "XX",
+    "status": "weird",
+    "submittedAt": null,
+    "ipAddress": "999.1.1.1",
+    "reviewedBy": "fb_missing_user"
+  },
+  {
+    "id": "fb_pr_004",
+    "fullName": "Rita Alves",
+    "email": "rita.alves@example.test",
+    "status": "rejected",
+    "submittedAt": 1697000000000,
+    "ipAddress": "::1",
+    "reviewedBy": "fb_u_002",
+    "reviewedAt": { "seconds": 1697100000, "nanoseconds": 0 },
+    "reviewNotes": "no fit",
+    "role": "Ghost Role"
+  }
+]

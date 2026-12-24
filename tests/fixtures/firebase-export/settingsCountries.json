@@ -1,0 +1,37 @@
+[
+  {
+    "id": "fb_c_001",
+    "name": "Portugal ",
+    "code": "pt",
+    "timezone": "Europe/Lisbon",
+    "isActive": true
+  },
+  {
+    "id": "fb_c_002",
+    "name": "Italia",
+    "code": "IT",
+    "timezone": "Europe/Rome",
+    "isActive": true
+  },
+  {
+    "id": "fb_c_003",
+    "name": "España",
+    "code": "ES",
+    "timezone": "Europe/Madrid",
+    "isActive": true
+  },
+  {
+    "id": "fb_c_004",
+    "name": "Narnia",
+    "code": "nr",
+    "timezone": "Mars/Olympus",
+    "isActive": false
+  },
+  {
+    "id": "fb_c_005",
+    "name": "Belgium",
+    "code": "BE",
+    "timezone": "Invalid/Zone",
+    "isActive": true
+  }
+]

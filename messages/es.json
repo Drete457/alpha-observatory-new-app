@@ -1,0 +1,1099 @@
+{
+  "common": {
+    "app_name": "Alpha Observatory"
+  },
+  "nav": {
+    "primary_label": "Navegación principal",
+    "menu_open": "Abrir el menú",
+    "user_menu": "Menú de la cuenta",
+    "sign_out": "Cerrar sesión",
+    "locale_switcher": "Cambiar idioma",
+    "theme": {
+      "label": "Tema de color",
+      "light": "Claro",
+      "dark": "Oscuro",
+      "system_resolved": "Sistema ({scheme})"
+    },
+    "dashboard": "Panel",
+    "users": "Usuarios",
+    "approvals": "Aprobaciones",
+    "activities": "Actividades",
+    "reception": "Recepción",
+    "administration": "Administración",
+    "logs": "Registros de auditoría",
+    "profile": "Perfil"
+  },
+  "auth": {
+    "sign_in_title": "Iniciar sesión",
+    "sign_in_description": "Usa la cuenta de Google de tu organización para acceder a Alpha Observatory.",
+    "continue_google": "Continuar con Google",
+    "switch_account_hint": "¿Iniciaste sesión con otra cuenta? Cierra la sesión primero.",
+    "provisioned_note": "Las cuentas se crean en estado inactivo y las activa un administrador."
+  },
+  "dashboard": {
+    "title": "Panel",
+    "description": "Bienvenido a Alpha Observatory.",
+    "welcome": "Hola, {name}",
+    "account_summary": "El estado actual de tu cuenta (leído en tiempo real de la base de datos).",
+    "write_access": "Acceso de escritura",
+    "overview": {
+      "section_label": "Resumen de administración",
+      "heading": "Resumen de administración",
+      "generated_at": "Actualizado a las {time} · se actualiza cada 30 s",
+      "stats": {
+        "users_total": "Usuarios registrados",
+        "users_detail": "{active} activos · {inactive} inactivos · {suspended} suspendidos",
+        "pending": "Registros pendientes",
+        "pending_oldest": "El más antiguo espera desde {date}",
+        "pending_none": "Nada pendiente de revisión",
+        "activities_total": "Actividades (totales)",
+        "activities_month": "{month}: {count} actividades · {participants} participaciones",
+        "reception_total": "Entradas de recepción (totales)",
+        "reception_month": "{month}: {count} entradas",
+        "new_users_month": "Nuevos usuarios este mes",
+        "new_users_month_detail": "Registrados durante {month} (UTC)",
+        "audit_total": "Entradas del registro de auditoría",
+        "audit_24h": "{count} en las últimas 24 horas"
+      },
+      "online": {
+        "title": "Conectados ahora",
+        "window_hint": "Activos en los últimos {minutes} minutos",
+        "empty": "Nadie más ha estado activo recientemente."
+      },
+      "health": {
+        "title": "Estado de la aplicación",
+        "description": "Estado en vivo de esta instancia del servidor.",
+        "status_ok": "Saludable",
+        "status_down": "No disponible",
+        "database": "Base de datos",
+        "db_latency": "Conectada · {ms} ms",
+        "uptime": "Tiempo activo",
+        "uptime_value": "{days}d {hours}h {minutes}m",
+        "app_version": "Versión de la app",
+        "node_version": "Node.js",
+        "environment": "Entorno",
+        "memory": "Memoria (RSS)",
+        "memory_value": "{mb} MB"
+      },
+      "recent": {
+        "title": "Actividades recientes",
+        "description": "Las 5 actividades más recientes por fecha.",
+        "empty": "Aún no hay actividades registradas."
+      }
+    }
+  },
+  "registration": {
+    "meta_title": "Únete a Alpha Observatory",
+    "title": "Registro",
+    "description": "Solicita unirte a Alpha Observatory. Tu solicitud será revisada por un administrador.",
+    "fields": {
+      "full_name": "Nombre completo",
+      "email": "Correo electrónico",
+      "contact_type": "Quiero unirme como",
+      "gender": "Género",
+      "group_age": "Grupo de edad",
+      "occupation": "Ocupación",
+      "local_hour": "Hora local / disponibilidad",
+      "media_contacted": "¿Cómo nos conociste?",
+      "placeholder_optional": "Opcional",
+      "placeholder_local_hour": "p. ej. noches (UTC+0)",
+      "placeholder_media": "p. ej. email, facebook",
+      "media_hint": "Separa varios elementos con comas.",
+      "contacted_by": "Contactado por"
+    },
+    "contacted_by": {
+      "hint": "Opcional — elige la persona que te contactó, si la hay.",
+      "search_placeholder": "Buscar por nombre…",
+      "open_list": "Abrir la lista de contactos",
+      "clear": "Quitar el contacto seleccionado",
+      "loading": "Cargando…",
+      "no_results": "Ningún nombre coincide.",
+      "error": "No se pudo cargar la lista. Inténtalo de nuevo."
+    },
+    "options": {
+      "contact_type": {
+        "volunteer": "Voluntario",
+        "beneficiary": "Beneficiario",
+        "partner": "Socio",
+        "other": "Otro"
+      },
+      "gender": {
+        "male": "Hombre",
+        "female": "Mujer",
+        "other": "Otro",
+        "prefer_not_to_say": "Prefiero no decirlo"
+      },
+      "group_age": {
+        "18-25": "18-25",
+        "26-35": "26-35",
+        "36-50": "36-50",
+        "50+": "50+"
+      }
+    },
+    "form": {
+      "submit": "Enviar registro",
+      "submitting": "Enviando…",
+      "turnstile_dev_note": "Comprobación de seguridad deshabilitada en desarrollo (claves de Turnstile sin configurar).",
+      "success": {
+        "title": "Registro enviado",
+        "description": "¡Gracias! Tu registro fue recibido y está pendiente de revisión."
+      },
+      "errors": {
+        "generic": "Error en el registro",
+        "VALIDATION_ERROR": "Corrige los campos marcados",
+        "ALREADY_EXISTS": "Este correo ya tiene un registro",
+        "RATE_LIMIT_EXCEEDED": "Demasiados intentos",
+        "BOT_DETECTED": "La comprobación de seguridad falló",
+        "INTERNAL_ERROR": "Se produjo un error inesperado"
+      }
+    },
+    "success": {
+      "meta_title": "Registro recibido",
+      "title": "¡Gracias!",
+      "description": "Tu registro ha sido recibido y será revisado por un administrador. Te notificaremos cuando tu cuenta sea activada.",
+      "back_home": "Volver al inicio"
+    }
+  },
+  "users": {
+    "meta_title": "Usuarios",
+    "title": "Usuarios",
+    "description": "Directorio de colaboradores. Los registros eliminados lógicamente se ocultan por defecto.",
+    "back_to_list": "Volver a usuarios",
+    "back_to_record": "Volver a la ficha",
+    "status": {
+      "active": "Activo",
+      "inactive": "Inactivo",
+      "suspended": "Suspendido"
+    },
+    "filters": {
+      "search_placeholder": "Buscar por nombre o correo…",
+      "status": "Estado",
+      "role": "Rol",
+      "country": "País"
+    },
+    "columns": {
+      "full_name": "Nombre completo",
+      "email": "Correo",
+      "role": "Rol",
+      "status": "Estado",
+      "country": "País",
+      "followed_by": "Seguido por",
+      "created_at": "Creado"
+    },
+    "actions": {
+      "create": "Nuevo usuario",
+      "edit": "Editar",
+      "delete": "Eliminar",
+      "export": "Exportar CSV"
+    },
+    "delete": {
+      "success": {
+        "title": "Usuario eliminado"
+      },
+      "errors": {
+        "generic": "No se pudo eliminar el usuario",
+        "VALIDATION_ERROR": "Solicitud no válida",
+        "FORBIDDEN": "No tienes permiso para eliminar usuarios",
+        "NOT_FOUND": "Usuario no encontrado",
+        "INVALID_STATE": "Este usuario no puede eliminarse",
+        "RATE_LIMIT_EXCEEDED": "Demasiadas solicitudes",
+        "INTERNAL_ERROR": "Se produjo un error inesperado"
+      }
+    },
+    "new": {
+      "meta_title": "Nuevo usuario",
+      "title": "Crear usuario"
+    },
+    "edit": {
+      "meta_title": "Editar usuario",
+      "title": "Editar usuario"
+    },
+    "avatar": {
+      "title": "Foto del usuario",
+      "file_label": "Archivo de foto del usuario",
+      "description": "Sube una imagen cuadrada pequeña (PNG, JPEG, GIF o WebP) para este usuario.",
+      "choose": "Elegir imagen",
+      "upload": "Subir",
+      "remove": "Eliminar",
+      "hint": "Tamaño máximo: {max} MB.",
+      "pending": "Seleccionada: {name}",
+      "preview_alt": "Vista previa de la foto del usuario",
+      "entity_name": "la foto de este usuario",
+      "success_upload": "Foto actualizada",
+      "success_remove": "Foto eliminada",
+      "error_too_large": "La imagen supera el tamaño máximo de {max} MB.",
+      "error_type": "Tipo de imagen no compatible. Usa PNG, JPEG, GIF o WebP."
+    },
+    "detail": {
+      "meta_title": "Detalle del usuario",
+      "card_title": "Ficha del colaborador",
+      "not_set": "Sin establecer",
+      "followed_by": "Seguido por",
+      "country": "País",
+      "local_hour": "Hora local / disponibilidad",
+      "media_contacted": "Medios de contacto",
+      "first_activity_date": "Fecha de la primera actividad",
+      "contacted_by": "Contactado por",
+      "gender": "Género",
+      "group_age": "Grupo de edad",
+      "contact_type": "Tipo de contacto",
+      "occupation": "Ocupación",
+      "created_at": "Creado",
+      "updated_at": "Actualizado",
+      "social": "Redes sociales"
+    },
+    "form": {
+      "fields": {
+        "full_name": "Nombre completo",
+        "email": "Correo",
+        "role_id": "Rol",
+        "status": "Estado",
+        "country_id": "País",
+        "followed_by_id": "Seguido por",
+        "contacted_by_id": "Contactado por",
+        "local_hour": "Hora local / disponibilidad",
+        "media_contacted": "Medios de contacto",
+        "first_activity_date": "Fecha de la primera actividad",
+        "gender": "Género",
+        "group_age": "Grupo de edad",
+        "occupation": "Ocupación",
+        "contact_type": "Tipo de contacto"
+      },
+      "options": {
+        "status": {
+          "active": "Activo",
+          "inactive": "Inactivo",
+          "suspended": "Suspendido"
+        },
+        "contact_type": {
+          "volunteer": "Voluntario",
+          "beneficiary": "Beneficiario",
+          "partner": "Socio",
+          "other": "Otro"
+        },
+        "gender": {
+          "male": "Hombre",
+          "female": "Mujer",
+          "other": "Otro",
+          "prefer_not_to_say": "Prefiero no decirlo"
+        },
+        "group_age": {
+          "18-25": "18-25",
+          "26-35": "26-35",
+          "36-50": "36-50",
+          "50+": "50+"
+        }
+      },
+      "none": "Ninguno",
+      "placeholder": "Seleccionar…",
+      "placeholder_media": "p. ej. email, facebook",
+      "media_hint": "Separa varios elementos con comas.",
+      "submit_create": "Crear usuario",
+      "submit_edit": "Guardar cambios",
+      "submitting": "Guardando…",
+      "cancel": "Cancelar",
+      "success": {
+        "create": "Usuario creado",
+        "edit": "Usuario actualizado"
+      },
+      "errors": {
+        "generic": "No se pudo guardar el usuario",
+        "VALIDATION_ERROR": "Corrige los campos marcados",
+        "ALREADY_EXISTS": "Este correo ya está en uso",
+        "FORBIDDEN": "No tienes permiso para gestionar usuarios",
+        "NOT_FOUND": "Usuario no encontrado",
+        "INVALID_STATE": "Este cambio no está permitido",
+        "RATE_LIMIT_EXCEEDED": "Demasiadas solicitudes. Cálmate.",
+        "INTERNAL_ERROR": "Se produjo un error inesperado"
+      }
+    }
+  },
+  "approvals": {
+    "meta_title": "Aprobaciones",
+    "title": "Registros pendientes",
+    "description": "Envíos públicos pendientes de revisión. Solo se listan los registros pendientes.",
+    "back_to_list": "Volver a aprobaciones",
+    "email_conflict": "Email ya existe en usuarios",
+    "cancel": "Cancelar",
+    "submitting": "Guardando…",
+    "status": {
+      "pending": "Pendiente",
+      "approved": "Aprobado",
+      "rejected": "Rechazado"
+    },
+    "filters": {
+      "search_placeholder": "Buscar por nombre o email…"
+    },
+    "columns": {
+      "full_name": "Nombre completo",
+      "email": "Email",
+      "contact_type": "Tipo de contacto",
+      "proposed_role": "Rol propuesto",
+      "submitted_at": "Enviado"
+    },
+    "actions": {
+      "approve": "Aprobar",
+      "reject": "Rechazar",
+      "review": "Revisar"
+    },
+    "approve": {
+      "title": "¿Aprobar a {name}?",
+      "description": "Se creará un nuevo usuario activo a partir de este envío y el registro se marcará como aprobado. Ambos cambios ocurren en una sola transacción.",
+      "notes_label": "Notas de revisión (opcional)",
+      "confirm": "Aprobar",
+      "success": "Registro aprobado"
+    },
+    "reject": {
+      "title": "¿Rechazar a {name}?",
+      "description": "El registro se marcará como rechazado. El motivo es obligatorio y queda registrado en la auditoría.",
+      "notes_label": "Motivo del rechazo (obligatorio)",
+      "confirm": "Rechazar",
+      "success": "Registro rechazado"
+    },
+    "detail": {
+      "meta_title": "Detalle del registro",
+      "card_title": "Envío",
+      "not_set": "Sin valor",
+      "contact_type": "Tipo de contacto",
+      "gender": "Género",
+      "group_age": "Grupo de edad",
+      "occupation": "Ocupación",
+      "local_hour": "Hora local / disponibilidad",
+      "media_contacted": "Medios contactados",
+      "first_activity_date": "Fecha de primera actividad",
+      "country": "País",
+      "followed_by": "Seguido por",
+      "contacted_by": "Contactado por",
+      "reviewed_at": "Revisado",
+      "reviewed_by": "Revisado por",
+      "review_notes": "Notas de revisión",
+      "promoted_to_user": "Usuario promovido",
+      "role_fallback": "Read (predeterminado)",
+      "social": "Redes sociales"
+    },
+    "options": {
+      "contact_type": {
+        "volunteer": "Voluntario",
+        "beneficiary": "Beneficiario",
+        "partner": "Socio",
+        "other": "Otro"
+      },
+      "gender": {
+        "male": "Masculino",
+        "female": "Femenino",
+        "other": "Otro",
+        "prefer_not_to_say": "Prefiero no decir"
+      },
+      "group_age": {
+        "18-25": "18-25",
+        "26-35": "26-35",
+        "36-50": "36-50",
+        "50+": "50+"
+      }
+    },
+    "errors": {
+      "generic": "No se pudo procesar el registro",
+      "VALIDATION_ERROR": "Corrige los campos marcados",
+      "ALREADY_EXISTS": "Ya existe un usuario con este email",
+      "FORBIDDEN": "No tienes permiso para revisar registros",
+      "NOT_FOUND": "Registro no encontrado",
+      "INVALID_STATE": "Este registro ya fue revisado",
+      "RATE_LIMIT_EXCEEDED": "Demasiadas solicitudes. Espera un poco.",
+      "INTERNAL_ERROR": "Ocurrió un error inesperado"
+    }
+  },
+  "activities": {
+    "meta_title": "Actividades",
+    "title": "Actividades",
+    "description": "Registro de actividades y eventos con sus participantes.",
+    "back_to_list": "Volver a actividades",
+    "cancel": "Cancelar",
+    "submitting": "Guardando…",
+    "columns": {
+      "title": "Título",
+      "type": "Tipo",
+      "date": "Fecha",
+      "participants": "Participantes",
+      "created_at": "Creada"
+    },
+    "filters": {
+      "search_placeholder": "Buscar por título…",
+      "type": "Tipo de actividad",
+      "date_from": "Desde",
+      "date_to": "Hasta"
+    },
+    "actions": {
+      "create": "Nueva actividad",
+      "edit": "Editar",
+      "delete": "Eliminar"
+    },
+    "form": {
+      "fields": {
+        "activity_type_id": "Tipo de actividad",
+        "activity_date": "Fecha de la actividad",
+        "title": "Título",
+        "notes": "Notas"
+      },
+      "placeholder": "Seleccionar…",
+      "submit_create": "Crear actividad",
+      "submit_edit": "Guardar cambios",
+      "submitting": "Guardando…",
+      "cancel": "Cancelar",
+      "success": {
+        "create": "Actividad creada",
+        "edit": "Actividad actualizada"
+      },
+      "errors": {
+        "generic": "No se pudo guardar la actividad",
+        "VALIDATION_ERROR": "Corrija los campos resaltados",
+        "ALREADY_EXISTS": "Este registro ya existe",
+        "FORBIDDEN": "No tiene permiso para gestionar actividades",
+        "NOT_FOUND": "Actividad no encontrada",
+        "INVALID_STATE": "El tipo de actividad seleccionado no está activo",
+        "RATE_LIMIT_EXCEEDED": "Demasiadas solicitudes. Inténtelo más tarde.",
+        "INTERNAL_ERROR": "Se produjo un error inesperado"
+      }
+    },
+    "new": {
+      "meta_title": "Nueva actividad",
+      "title": "Nueva actividad"
+    },
+    "edit": {
+      "meta_title": "Editar actividad",
+      "title": "Editar actividad"
+    },
+    "detail": {
+      "meta_title": "Detalles de la actividad",
+      "card_title": "Actividad",
+      "type": "Tipo",
+      "activity_date": "Fecha de la actividad",
+      "participants_count": "Participantes",
+      "created_at": "Creada",
+      "updated_at": "Actualizada",
+      "notes": "Notas",
+      "back": "Volver a la actividad"
+    },
+    "delete": {
+      "success": {
+        "title": "Actividad eliminada"
+      },
+      "errors": {
+        "generic": "No se pudo eliminar la actividad",
+        "FORBIDDEN": "No tiene permiso para eliminar actividades",
+        "NOT_FOUND": "Actividad no encontrada",
+        "INVALID_STATE": "Esta actividad ya fue eliminada",
+        "RATE_LIMIT_EXCEEDED": "Demasiadas solicitudes. Inténtelo más tarde.",
+        "INTERNAL_ERROR": "Se produjo un error inesperado"
+      }
+    },
+    "participants": {
+      "title": "Participantes",
+      "columns": {
+        "user": "Participante",
+        "email": "Correo electrónico",
+        "attended_at": "Asistencia",
+        "notes": "Notas"
+      },
+      "add": {
+        "user_label": "Añadir colaborador",
+        "notes_label": "Notas (opcional)",
+        "submit": "Añadir participante",
+        "submitting": "Añadiendo…",
+        "success": "Participante añadido",
+        "errors": {
+          "generic": "No se pudo añadir el participante",
+          "VALIDATION_ERROR": "Corrija los campos resaltados",
+          "ALREADY_EXISTS": "Este usuario ya es participante",
+          "FORBIDDEN": "No tiene permiso para gestionar participantes",
+          "NOT_FOUND": "Actividad no encontrada",
+          "INVALID_STATE": "Esta actividad fue eliminada",
+          "RATE_LIMIT_EXCEEDED": "Demasiadas solicitudes. Inténtelo más tarde.",
+          "INTERNAL_ERROR": "Se produjo un error inesperado"
+        }
+      },
+      "remove": {
+        "label": "Eliminar participante",
+        "success": "Participante eliminado",
+        "errors": {
+          "generic": "No se pudo eliminar el participante",
+          "FORBIDDEN": "No tiene permiso para gestionar participantes",
+          "NOT_FOUND": "Participante no encontrado en esta actividad",
+          "RATE_LIMIT_EXCEEDED": "Demasiadas solicitudes. Inténtelo más tarde.",
+          "INTERNAL_ERROR": "Se produjo un error inesperado"
+        }
+      }
+    },
+    "types": {
+      "meta_title": "Tipos de actividad",
+      "title": "Tipos de actividad",
+      "description": "Catálogo de tipos de actividad. Solo los administradores pueden modificarlo.",
+      "active": "Activo",
+      "inactive": "Inactivo",
+      "dialog": {
+        "description": "Los nombres deben ser únicos. No se puede eliminar mientras existan actividades que usen este tipo."
+      },
+      "fields": {
+        "name": "Nombre",
+        "description": "Descripción",
+        "is_active": "Activo (disponible para nuevas actividades)"
+      },
+      "columns": {
+        "name": "Nombre",
+        "description": "Descripción",
+        "status": "Estado",
+        "usage": "Actividades",
+        "created_at": "Creada"
+      },
+      "actions": {
+        "create": "Nuevo tipo",
+        "edit": "Editar",
+        "activate": "Activar",
+        "deactivate": "Desactivar",
+        "delete": "Eliminar"
+      },
+      "create": {
+        "title": "Nuevo tipo de actividad",
+        "confirm": "Crear",
+        "success": "Tipo de actividad creado"
+      },
+      "edit": {
+        "title": "Editar tipo de actividad",
+        "confirm": "Guardar",
+        "success": "Tipo de actividad actualizado"
+      },
+      "activate": {
+        "success": "Tipo de actividad activado"
+      },
+      "deactivate": {
+        "success": "Tipo de actividad desactivado"
+      },
+      "delete": {
+        "success": "Tipo de actividad eliminado",
+        "errors": {
+          "generic": "No se pudo eliminar el tipo de actividad",
+          "FORBIDDEN": "Solo los administradores pueden gestionar tipos de actividad",
+          "NOT_FOUND": "Tipo de actividad no encontrado",
+          "INVALID_STATE": "Este tipo de actividad es usado por actividades existentes",
+          "RATE_LIMIT_EXCEEDED": "Demasiadas solicitudes. Inténtelo más tarde.",
+          "INTERNAL_ERROR": "Se produjo un error inesperado"
+        }
+      },
+      "errors": {
+        "generic": "No se pudo guardar el tipo de actividad",
+        "VALIDATION_ERROR": "Corrija los campos resaltados",
+        "ALREADY_EXISTS": "Ya existe un tipo de actividad con este nombre",
+        "FORBIDDEN": "Solo los administradores pueden gestionar tipos de actividad",
+        "NOT_FOUND": "Tipo de actividad no encontrado",
+        "INVALID_STATE": "Este tipo de actividad es usado por actividades existentes",
+        "RATE_LIMIT_EXCEEDED": "Demasiadas solicitudes. Inténtelo más tarde.",
+        "INTERNAL_ERROR": "Se produjo un error inesperado"
+      }
+    }
+  },
+  "reception": {
+    "meta_title": "Registro de recepción",
+    "title": "Registro de recepción",
+    "description": "Quién entró, cuándo y por qué. Las entradas son inmutables una vez registradas.",
+    "back_to_list": "Volver al registro de recepción",
+    "kind": {
+      "registered": "Registrado",
+      "visitor": "Visitante"
+    },
+    "columns": {
+      "entry_date": "Hora de entrada",
+      "who": "Quién",
+      "purpose": "Motivo",
+      "kind": "Tipo",
+      "created_by": "Registrado por"
+    },
+    "filters": {
+      "search_placeholder": "Buscar visitante, motivo, notas…",
+      "date_from": "Desde",
+      "date_to": "Hasta"
+    },
+    "actions": {
+      "create": "Entrada rápida",
+      "back_to_log": "Volver al registro"
+    },
+    "new": {
+      "meta_title": "Entrada rápida de recepción",
+      "title": "Entrada rápida de recepción",
+      "description": "Registre la visita de un colaborador o de un visitante. Elija un usuario registrado o escriba el nombre del visitante: al menos uno es obligatorio."
+    },
+    "detail": {
+      "meta_title": "Entrada de recepción",
+      "title": "Entrada de recepción",
+      "title_fallback": "Entrada de recepción",
+      "entry_date": "Hora de entrada",
+      "visitor_name": "Visitante",
+      "purpose": "Motivo",
+      "notes": "Notas",
+      "created_at": "Registrado el",
+      "created_by": "Registrado por",
+      "user": "Colaborador"
+    },
+    "form": {
+      "fields": {
+        "entry_date": "Hora de entrada",
+        "user_id": "Usuario registrado",
+        "visitor_name": "Nombre del visitante",
+        "visitor_name_placeholder": "Visitante externo…",
+        "purpose": "Motivo",
+        "notes": "Notas"
+      },
+      "placeholder": "Seleccione un usuario…",
+      "identity_hint": "Se requiere un usuario registrado o el nombre del visitante.",
+      "submit": "Registrar entrada",
+      "back_to_log": "Volver al registro",
+      "success": {
+        "create": "Entrada de recepción registrada"
+      },
+      "errors": {
+        "generic": "No se pudo registrar la entrada",
+        "VALIDATION_ERROR": "Corrija los campos marcados",
+        "FORBIDDEN": "No tiene permiso para registrar entradas de recepción",
+        "NOT_FOUND": "Entrada de recepción no encontrada",
+        "INVALID_STATE": "La entrada no puede registrarse en el estado actual",
+        "RATE_LIMIT_EXCEEDED": "Demasiadas solicitudes. Espere un momento.",
+        "INTERNAL_ERROR": "Se produjo un error inesperado"
+      }
+    }
+  },
+  "administration": {
+    "meta_title": "Administración",
+    "title": "Administración",
+    "description": "Ajustes de la aplicación y permisos de roles.",
+    "back_to_administration": "Volver a administración",
+    "cancel": "Cancelar",
+    "submitting": "Guardando…",
+    "sections": {
+      "settings": {
+        "title": "Ajustes de la aplicación",
+        "description": "Tokens de acceso externos y lista de países.",
+        "open": "Gestionar ajustes"
+      },
+      "roles": {
+        "title": "Roles y permisos",
+        "description": "Consulta la matriz de roles. Solo los administradores pueden editar permisos.",
+        "open": "Ver roles"
+      },
+      "countries": {
+        "title": "Países",
+        "description": "Lista de referencia usada por los perfiles de usuario.",
+        "open": "Abrir ajustes"
+      }
+    },
+    "settings": {
+      "meta_title": "Ajustes",
+      "title": "Ajustes",
+      "description": "Tokens de acceso externos y lista de países.",
+      "generic_title": "Accesos externos",
+      "hint": "Las claves se convierten a minúsculas. Los cambios quedan en el registro de auditoría.",
+      "dialog": {
+        "description": "Los valores se validan según el tipo seleccionado."
+      },
+      "columns": {
+        "id": "Clave",
+        "type": "Tipo",
+        "value": "Valor",
+        "description": "Descripción",
+        "updated_at": "Última actualización"
+      },
+      "actions": {
+        "create": "Nueva clave",
+        "edit": "Editar clave",
+        "delete": "Eliminar clave"
+      },
+      "create": {
+        "title": "Nueva clave"
+      },
+      "edit": {
+        "title": "Editar clave"
+      },
+      "form": {
+        "fields": {
+          "id": "Clave",
+          "type": "Tipo",
+          "value": "Valor",
+          "description": "Descripción"
+        },
+        "types": {
+          "string": "Texto",
+          "number": "Número",
+          "boolean": "Sí / No",
+          "json": "JSON"
+        },
+        "value_placeholder": "Elige un valor",
+        "id_hint": "Las claves existentes se sobrescriben con el valor guardado.",
+        "submit": {
+          "create": "Crear",
+          "edit": "Guardar"
+        },
+        "success": {
+          "create": "Clave creada",
+          "edit": "Clave guardada"
+        },
+        "errors": {
+          "VALIDATION_ERROR": "Datos no válidos",
+          "UNAUTHORIZED": "La sesión caducó. Inicia sesión de nuevo.",
+          "FORBIDDEN": "Solo los administradores pueden gestionar ajustes.",
+          "NOT_FOUND": "Clave no encontrada",
+          "RATE_LIMIT_EXCEEDED": "Demasiadas solicitudes. Baja el ritmo.",
+          "INTERNAL_ERROR": "Error inesperado. Inténtalo de nuevo.",
+          "generic": "No se pudo guardar la clave"
+        }
+      },
+      "delete": {
+        "success": "Clave eliminada",
+        "errors": {
+          "NOT_FOUND": "Clave no encontrada",
+          "FORBIDDEN": "Solo los administradores pueden eliminar claves.",
+          "generic": "No se pudo eliminar la clave"
+        }
+      }
+    },
+    "countries": {
+      "title": "Países",
+      "description": "Crea, edita, activa o elimina países de referencia.",
+      "hint": "Al eliminar un país se desasigna de los usuarios que lo referencian.",
+      "active": "Activo",
+      "inactive": "Inactivo",
+      "dialog": {
+        "description": "Código ISO 3166-1 alpha-2, a mayúsculas automáticamente."
+      },
+      "columns": {
+        "name": "Nombre",
+        "code": "Código",
+        "timezone": "Zona horaria",
+        "status": "Estado",
+        "usage": "Usuarios"
+      },
+      "actions": {
+        "create": "Nuevo país",
+        "edit": "Editar país",
+        "activate": "Activar país",
+        "deactivate": "Desactivar país",
+        "delete": "Eliminar país"
+      },
+      "create": {
+        "title": "Nuevo país",
+        "confirm": "Crear",
+        "success": "País creado"
+      },
+      "edit": {
+        "title": "Editar país",
+        "confirm": "Guardar",
+        "success": "País guardado"
+      },
+      "activate": {
+        "success": "País activado"
+      },
+      "deactivate": {
+        "success": "País desactivado"
+      },
+      "fields": {
+        "name": "Nombre",
+        "code": "Código",
+        "timezone": "Zona horaria",
+        "timezone_hint": "Nombre IANA, p. ej. Europe/Lisbon",
+        "is_active": "Activo"
+      },
+      "errors": {
+        "VALIDATION_ERROR": "Datos no válidos",
+        "ALREADY_EXISTS": "Ya existe un país con este código.",
+        "UNAUTHORIZED": "La sesión caducó. Inicia sesión de nuevo.",
+        "FORBIDDEN": "Solo los administradores pueden gestionar países.",
+        "NOT_FOUND": "País no encontrado",
+        "RATE_LIMIT_EXCEEDED": "Demasiadas solicitudes. Baja el ritmo.",
+        "INTERNAL_ERROR": "Error inesperado. Inténtalo de nuevo.",
+        "generic": "No se pudo guardar el país"
+      },
+      "delete": {
+        "success": "País eliminado",
+        "errors": {
+          "NOT_FOUND": "País no encontrado",
+          "FORBIDDEN": "Solo los administradores pueden eliminar países.",
+          "generic": "No se pudo eliminar el país"
+        }
+      },
+      "search_label": "Buscar países",
+      "search_placeholder": "Buscar por nombre, código o zona horaria…"
+    },
+    "roles": {
+      "meta_title": "Roles y permisos",
+      "title": "Roles y permisos",
+      "description": "Qué permisos concede cada rol.",
+      "hint_edit": "Cambia permisos y guarda. Los efectos son en la siguiente acción y quedan auditados.",
+      "hint_readonly": "Vista de solo lectura. Solo los administradores pueden cambiar permisos.",
+      "loading": "Cargando roles…",
+      "system_badge": "Sistema",
+      "discard": "Descartar",
+      "save": {
+        "label": "Guardar cambios",
+        "success": "Permisos actualizados"
+      },
+      "errors": {
+        "VALIDATION_ERROR": "Datos no válidos",
+        "UNAUTHORIZED": "La sesión caducó. Inicia sesión de nuevo.",
+        "FORBIDDEN": "Solo los administradores pueden editar permisos.",
+        "NOT_FOUND": "Rol o permiso no encontrado.",
+        "INVALID_STATE": "Operación rechazada.",
+        "RATE_LIMIT_EXCEEDED": "Demasiadas solicitudes. Baja el ritmo.",
+        "INTERNAL_ERROR": "Error inesperado. Inténtalo de nuevo.",
+        "generic": "No se pudieron guardar los permisos"
+      }
+    },
+    "tokens": {
+      "title": "Accesos externos",
+      "description": "Tokens de acceso para consultas externas de solo lectura (IA/automatización). Los tokens caducan como máximo a los 7 días; los caducados se eliminan automáticamente 3 días después.",
+      "hint": "El valor del token se muestra una única vez, al crearlo. Guárdalo de forma segura: no se puede recuperar.",
+      "active": "Activo",
+      "expired": "Caducado",
+      "cancel": "Cancelar",
+      "generating": "Generando…",
+      "copy_failed": "No se pudo copiar: selecciona el texto del token manualmente.",
+      "columns": {
+        "name": "Nombre",
+        "token": "Token",
+        "description": "Descripción",
+        "expires_at": "Caduca",
+        "last_used_at": "Último uso",
+        "created_at": "Creado"
+      },
+      "fields": {
+        "name": "Nombre",
+        "name_placeholder": "p. ej. Asistente IA del propietario",
+        "description": "Descripción",
+        "description_placeholder": "Quién usará este token…",
+        "ttl_days": "Validez (días)",
+        "ttl_hint": "Entre 1 y {max} días."
+      },
+      "actions": {
+        "generate": "Generar token",
+        "delete": "Eliminar token"
+      },
+      "generate": {
+        "title": "Generar token de acceso",
+        "description": "Nombra el token, describe su propósito y elige una validez de hasta 7 días. El valor lo genera el servidor.",
+        "submit": "Generar token",
+        "created_hint": "Token creado. Cópialo ahora: es la única vez que se mostrará.",
+        "token_label": "Token de acceso",
+        "copy": "Copiar token",
+        "show_once_warning": "Este valor no volverá a mostrarse. Si lo pierdes, elimina el token y genera uno nuevo.",
+        "done": "Hecho",
+        "copy_prompt": "Copiar prompt de IA con token",
+        "prompt_copied": "Prompt de IA copiado",
+        "copy_prompt_hint": "Copia el prompt completo listo para pegar en tu asistente de IA, con este token ya insertado en la última línea.",
+        "prompt_copy_failed": "No se pudo copiar el prompt: usa la plantilla del README."
+      },
+      "delete": {
+        "success": "Token eliminado",
+        "errors": {
+          "generic": "No se pudo eliminar el token",
+          "NOT_FOUND": "Token no encontrado",
+          "FORBIDDEN": "Solo los administradores pueden gestionar los tokens de acceso.",
+          "UNAUTHORIZED": "Tu sesión ha caducado. Inicia sesión de nuevo.",
+          "RATE_LIMIT_EXCEEDED": "Demasiadas solicitudes. Ve más despacio.",
+          "INTERNAL_ERROR": "Error inesperado. Inténtalo de nuevo."
+        }
+      },
+      "errors": {
+        "generic": "No se pudo generar el token",
+        "VALIDATION_ERROR": "Corrige los campos resaltados",
+        "FORBIDDEN": "Solo los administradores pueden gestionar los tokens de acceso.",
+        "UNAUTHORIZED": "Tu sesión ha caducado. Inicia sesión de nuevo.",
+        "RATE_LIMIT_EXCEEDED": "Demasiadas solicitudes. Ve más despacio.",
+        "INTERNAL_ERROR": "Error inesperado. Inténtalo de nuevo."
+      },
+      "api_hint": "Endpoint de solo lectura: GET /api/external/{users|activities|countries} con cabecera Authorization: Bearer <token>."
+    },
+    "social_networks": {
+      "title": "Redes sociales",
+      "description": "Añade nuevas redes sociales o desactiva las antiguas. Las redes nunca se eliminan ni se renombran — las entradas existentes de los usuarios conservan su significado.",
+      "hint": "Desactivar oculta una red de las nuevas selecciones; los identificadores ya guardados se conservan.",
+      "active": "Activa",
+      "inactive": "Inactiva",
+      "dialog_description": "El nombre es permanente una vez creado — no se puede renombrar ni eliminar.",
+      "columns": {
+        "name": "Nombre",
+        "status": "Estado",
+        "usage": "Usuarios"
+      },
+      "actions": {
+        "create": "Nueva red",
+        "activate": "Activar red",
+        "deactivate": "Desactivar red"
+      },
+      "create": {
+        "title": "Nueva red social",
+        "confirm": "Crear",
+        "success": "Red social creada"
+      },
+      "activate": {
+        "success": "Red social activada"
+      },
+      "deactivate": {
+        "success": "Red social desactivada"
+      },
+      "fields": {
+        "name": "Nombre",
+        "is_active": "Activa"
+      },
+      "errors": {
+        "VALIDATION_ERROR": "Datos no válidos",
+        "ALREADY_EXISTS": "Ya existe una red con este nombre.",
+        "UNAUTHORIZED": "Tu sesión ha caducado. Inicia sesión de nuevo.",
+        "FORBIDDEN": "Solo los administradores pueden gestionar las redes sociales.",
+        "NOT_FOUND": "Red social no encontrada",
+        "RATE_LIMIT_EXCEEDED": "Demasiadas solicitudes. Ve más despacio.",
+        "INTERNAL_ERROR": "Error inesperado. Inténtalo de nuevo.",
+        "generic": "No se pudo guardar la red social"
+      }
+    }
+  },
+  "logs": {
+    "meta_title": "Registros de auditoría",
+    "title": "Registros de auditoría",
+    "description": "Pista inmutable de operaciones privilegiadas. Los campos sensibles de los payloads están enmascarados.",
+    "columns": {
+      "occurred_at": "Cuándo",
+      "action": "Acción",
+      "user": "Usuario",
+      "entity": "Entidad",
+      "ip": "IP"
+    },
+    "actions": {
+      "view_payload": "Ver payload",
+      "create": "Crear",
+      "update": "Actualizar",
+      "delete": "Eliminar",
+      "approve": "Aprobar",
+      "reject": "Rechazar",
+      "login": "Acceso",
+      "logout": "Salida",
+      "export": "Exportar",
+      "import": "Importar"
+    },
+    "filters": {
+      "action": "Acción",
+      "user": "Usuario",
+      "entity_type": "Entidad",
+      "date_from": "Desde",
+      "date_to": "Hasta"
+    },
+    "dialog": {
+      "title": "Entrada de auditoría",
+      "description": "Contexto completo de la solicitud de esta entrada de auditoría.",
+      "fields": {
+        "occurred_at": "Ocurrió el",
+        "action": "Acción",
+        "user": "Usuario",
+        "entity": "Entidad",
+        "ip": "Dirección IP",
+        "user_agent": "User agent"
+      },
+      "payload": {
+        "previous": "Datos anteriores",
+        "new": "Datos nuevos"
+      },
+      "masking_note": "Los valores sensibles (p. ej. correos) se enmascaran en el servidor antes de mostrarse.",
+      "close": "Cerrar"
+    }
+  },
+  "profile": {
+    "meta_title": "Mi perfil",
+    "title": "Mi perfil",
+    "description": "Consulta y edita tus datos. El rol, el estado y el correo los administran los gestores.",
+    "readonly": {
+      "title": "Cuenta",
+      "email": "Correo",
+      "role": "Rol",
+      "status": "Estado",
+      "followed_by": "Seguido por",
+      "contacted_by": "Contactado por",
+      "created_at": "Miembro desde",
+      "updated_at": "Última actualización",
+      "note": "Estos campos son de solo lectura: tu correo es la dirección de acceso de Google; rol y estado los gestiona la administración."
+    },
+    "avatar": {
+      "title": "Foto de perfil",
+      "file_label": "Archivo de la foto de perfil",
+      "description": "Sube una imagen pequeña y cuadrada (PNG, JPEG, GIF o WebP).",
+      "choose": "Elegir imagen",
+      "upload": "Subir",
+      "remove": "Quitar",
+      "hint": "Tamaño máximo: {max} MB.",
+      "pending": "Seleccionada: {name}",
+      "preview_alt": "Vista previa de la foto de perfil",
+      "entity_name": "tu foto de perfil",
+      "success_upload": "Foto actualizada",
+      "success_remove": "Foto eliminada",
+      "error_too_large": "La imagen supera el tamaño máximo de {max} MB.",
+      "error_type": "Tipo de imagen no admitido. Usa PNG, JPEG, GIF o WebP."
+    },
+    "form": {
+      "title": "Datos personales",
+      "submitting": "Guardando...",
+      "success": "Perfil actualizado"
+    },
+    "errors": {
+      "generic": "No se pudo guardar el perfil",
+      "VALIDATION_ERROR": "Corrige los campos marcados",
+      "FORBIDDEN": "No tienes permiso para gestionar tu perfil",
+      "NOT_FOUND": "No se encontró tu cuenta",
+      "RATE_LIMIT_EXCEEDED": "Demasiadas solicitudes. Baja el ritmo.",
+      "INTERNAL_ERROR": "Se produjo un error inesperado"
+    },
+    "sessions": {
+      "title": "Sesiones",
+      "description": "Cierra todas las sesiones activas de tu cuenta en todos los dispositivos. Tendrás que iniciar sesión de nuevo, también en este dispositivo.",
+      "button": "Cerrar sesión en todas partes",
+      "confirm_title": "¿Cerrar sesión en todas partes?",
+      "confirm_description": "Se cerrarán todas las sesiones de tu cuenta, incluida esta. Úsalo si sospechas que otra persona tiene acceso a tu cuenta.",
+      "confirm_action": "Cerrar sesión en todas partes",
+      "success": "Todas las sesiones revocadas",
+      "error": "No se pudieron revocar las sesiones. Inténtalo de nuevo."
+    }
+  },
+  "suspended": {
+    "title": "Cuenta suspendida",
+    "description": "Un administrador ha suspendido tu cuenta. Contacta con soporte si crees que es un error."
+  },
+  "pending_approval": {
+    "title": "Pendiente de activación",
+    "description": "Tu cuenta se ha creado y está a la espera de activación por un administrador."
+  },
+  "table": {
+    "empty": "Sin datos",
+    "loading": "Cargando…",
+    "previous": "Anterior",
+    "next": "Siguiente",
+    "page_indicator": "Página {page}",
+    "last_page": "Última página",
+    "search_placeholder": "Buscar…",
+    "all": "Todos",
+    "apply_filters": "Aplicar filtros",
+    "clear_filters": "Limpiar",
+    "confirm_title": "Confirmar eliminación",
+    "confirm_delete_description": "¿Seguro que quieres eliminar {entityName}?",
+    "confirm_delete": "Eliminar",
+    "cancel": "Cancelar"
+  },
+  "errors": {
+    "unexpected_title": "Algo salió mal",
+    "unexpected_description": "Se produjo un error inesperado. Inténtalo de nuevo; si persiste, contacta con un administrador.",
+    "unexpected_description_ref": "Se produjo un error inesperado (ref: {digest}). Si persiste, contacta con un administrador.",
+    "boundary_title": "Algo salió mal",
+    "boundary_description": "Se produjo un error inesperado. Inténtalo de nuevo; si persiste, contacta con un administrador.",
+    "boundary_description_ref": "Se produjo un error inesperado. Inténtalo de nuevo; si persiste, contacta con un administrador. (ref: {digest})",
+    "try_again": "Intentar de nuevo"
+  },
+  "toast": {},
+  "social": {
+    "label": "Redes sociales",
+    "select_placeholder": "Selecciona redes…",
+    "hint": "Elige una o más redes e introduce tu nombre de usuario o número de teléfono. Una selección dejada vacía no se guarda.",
+    "handle_placeholder": "Contacto",
+    "remove": "Eliminar {network}"
+  }
+}

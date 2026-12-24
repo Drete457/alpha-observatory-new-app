@@ -1,0 +1,13 @@
+.next/
+node_modules/
+out/
+build/
+coverage/
+playwright-report/
+test-results/
+pnpm-lock.yaml
+# drizzle-kit generated artifacts (regenerated on every db:generate):
+src/server/db/migrations/meta/
+public/
+src/app/globals.css
+messages/

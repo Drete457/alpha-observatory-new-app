@@ -1,0 +1,32 @@
+[
+  {
+    "id": "fb_a_001",
+    "activityType": "Contact session",
+    "activityDate": 1693500000000,
+    "title": "  weekly cafe ",
+    "notes": "good turnout",
+    "createdAt": 1693500100000,
+    "updatedAt": 1693600000000,
+    "createdBy": "fb_u_001",
+    "participants": ["fb_u_001", "fb_u_002", "fb_u_002", "fb_u_006"]
+  },
+  {
+    "id": "fb_a_002",
+    "activityType": "Town Hall Outreach",
+    "activityDate": { "seconds": 1696000000, "nanoseconds": 0 },
+    "title": "",
+    "notes": null,
+    "createdAt": "2023-09-30T12:00:00Z",
+    "createdBy": "fb_missing_user",
+    "deletedBy": "fb_u_001"
+  },
+  {
+    "id": "fb_a_003",
+    "activityType": "Seasonal Event",
+    "activityDate": null,
+    "title": "Winter gathering",
+    "createdAt": 1679000000000,
+    "createdBy": "fb_u_002",
+    "participants": []
+  }
+]

@@ -1,0 +1,31 @@
+[
+  {
+    "id": "fb_p_001",
+    "activityId": "fb_a_002",
+    "userId": "fb_u_002",
+    "attendedAt": 1696003600000,
+    "notes": "first visit",
+    "addedBy": "fb_u_001"
+  },
+  {
+    "id": "fb_p_002",
+    "activityId": "fb_a_002",
+    "userId": "fb_u_002",
+    "attendedAt": null,
+    "notes": null,
+    "addedBy": null
+  },
+  {
+    "id": "fb_p_003",
+    "activityId": "fb_a_999",
+    "userId": "fb_u_001",
+    "attendedAt": null,
+    "notes": null,
+    "addedBy": null
+  },
+  {
+    "id": "fb_p_004",
+    "activityId": "fb_a_003",
+    "userId": "fb_u_004"
+  }
+]

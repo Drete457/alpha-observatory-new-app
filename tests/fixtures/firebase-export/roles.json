@@ -1,0 +1,19 @@
+[
+  {
+    "id": "fb_role_001",
+    "name": "Ambit Coordinator",
+    "description": "Legacy coordinator role migrated from Firebase",
+    "permissionKeys": [
+      "users.read",
+      "reception.read",
+      "activities.read",
+      "profile.self",
+      "logs.admin"
+    ]
+  },
+  {
+    "id": "fb_role_002",
+    "name": "read",
+    "description": "Collides with the seeded Read role (natural-key reuse expected)"
+  }
+]

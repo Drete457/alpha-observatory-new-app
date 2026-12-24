@@ -1,0 +1,42 @@
+[
+  {
+    "id": "fb_r_001",
+    "entryDate": 1693600000000,
+    "user": "fb_u_001",
+    "visitorName": null,
+    "purpose": "meeting",
+    "notes": "with collaborator",
+    "createdAt": 1693600000000,
+    "createdBy": "fb_u_002"
+  },
+  {
+    "id": "fb_r_002",
+    "entryDate": "2023-11-11T10:00:00Z",
+    "user": null,
+    "visitorName": "Luísa Visitor",
+    "purpose": "info",
+    "notes": "",
+    "createdAt": 1699696800000,
+    "createdBy": "fb_u_001"
+  },
+  {
+    "id": "fb_r_003",
+    "entryDate": { "seconds": 1697000000, "nanoseconds": 500000000 },
+    "user": "fb_u_002",
+    "visitorName": "Timestamp object visitor",
+    "purpose": null,
+    "notes": null,
+    "createdAt": null,
+    "createdBy": null
+  },
+  {
+    "id": "fb_r_004",
+    "entryDate": 1700000000000,
+    "user": "fb_missing_user",
+    "visitorName": null,
+    "purpose": null,
+    "notes": null,
+    "createdAt": null,
+    "createdBy": "fb_missing_user"
+  }
+]
